@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
- "generated": "2026-11-28T15:39:18Z",
+ "generated": "2026-11-29T15:40:29Z",
  "boards": [
   {
    "name": "Anthropic",
@@ -6144,26 +6144,6 @@ window.JOBS_DATA = {
   },
   {
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
-   "posted": "2026-10-15",
-   "org": "Databricks",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
-   "posted": "2026-10-15",
-   "org": "Databricks",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "location": "Remote - Sweden",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
    "posted": "2026-10-15",
@@ -6176,6 +6156,26 @@ window.JOBS_DATA = {
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "location": "Remote - France",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
+   "posted": "2026-10-15",
+   "org": "Databricks",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "posted": "2026-10-15",
+   "org": "Databricks",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-10-15",
    "org": "Databricks",
    "sector": "industry",
@@ -6384,8 +6384,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Specialist Solutions Architect - AI/ML",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
+   "location": "Mumbai, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
    "posted": "2026-06-16",
    "org": "Databricks",
    "sector": "industry",
@@ -6394,8 +6394,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Specialist Solutions Architect - AI/ML",
-   "location": "Mumbai, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
+   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
    "posted": "2026-06-16",
    "org": "Databricks",
    "sector": "industry",
@@ -6863,26 +6863,6 @@ window.JOBS_DATA = {
    "source": "amazon"
   },
   {
-   "title": "Sr. Applied Scientist, SITE",
-   "location": "Seattle, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10612018/sr-applied-scientist-site",
-   "posted": "2026-11-23",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Research",
-   "source": "amazon"
-  },
-  {
-   "title": "Senior Applied Scientist, Last Hundred Yards",
-   "location": "Santa Clara, California, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10612089/senior-applied-scientist-last-hundred-yards",
-   "posted": "2026-11-23",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Research",
-   "source": "amazon"
-  },
-  {
    "title": "Senior Applied Scientist, Demand Tech, Amazon Ads",
    "location": "Edinburgh, Scotland, GBR",
    "url": "https://www.amazon.jobs/en/jobs/10611009/senior-applied-scientist-demand-tech-amazon-ads",
@@ -6906,6 +6886,16 @@ window.JOBS_DATA = {
    "title": "Senior Applied Scientist, AWS Elemental",
    "location": "Portland, Oregon, USA",
    "url": "https://www.amazon.jobs/en/jobs/10612094/senior-applied-scientist-aws-elemental",
+   "posted": "2026-11-23",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
+   "title": "Sr. Applied Scientist, Agentic Automated Reasoning Group",
+   "location": "Boston, Massachusetts, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10608296/sr-applied-scientist-agentic-automated-reasoning-group",
    "posted": "2026-11-23",
    "org": "Amazon",
    "sector": "industry",
@@ -7176,6 +7166,16 @@ window.JOBS_DATA = {
    "title": "Applied Scientist, Selling Partner Support Engagement",
    "location": "Seattle, Washington, USA",
    "url": "https://www.amazon.jobs/en/jobs/10609713/applied-scientist-selling-partner-support-engagement",
+   "posted": "2026-11-19",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
+   "title": "Research Scientist II - AMZ10564041",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10608900/research-scientist-ii-amz10564041",
    "posted": "2026-11-19",
    "org": "Amazon",
    "sector": "industry",
@@ -7623,9 +7623,9 @@ window.JOBS_DATA = {
    "source": "workday"
   },
   {
-   "title": "Senior Robotics Research Engineer, Robotics and AI for Drug Discovery",
+   "title": "Senior Data Scientist, Data Quality and AI Evaluation",
    "location": "US, CA, Santa Clara",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Robotics-Research-Engineer--Robotics-and-AI-for-Drug-Discovery_JR2016068",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Data-Scientist--Data-Quality-and-AI-Evaluation_JR2028769",
    "posted": "2026-11-25",
    "org": "NVIDIA",
    "sector": "industry",
@@ -7633,9 +7633,9 @@ window.JOBS_DATA = {
    "source": "workday"
   },
   {
-   "title": "Senior Data Scientist, Data Quality and AI Evaluation",
+   "title": "Senior Robotics Research Engineer, Robotics and AI for Drug Discovery",
    "location": "US, CA, Santa Clara",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Data-Scientist--Data-Quality-and-AI-Evaluation_JR2028769",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Robotics-Research-Engineer--Robotics-and-AI-for-Drug-Discovery_JR2016068",
    "posted": "2026-11-25",
    "org": "NVIDIA",
    "sector": "industry",
@@ -8253,13 +8253,13 @@ window.JOBS_DATA = {
    "source": "Chronicle Jobs"
   },
   {
-   "title": "Specialist in Cooperative Extension (Professor of Cooperative Extension) Artificial Intelligence",
-   "org": "University of California Agriculture and Natural Resources",
-   "location": "Merced, California (US)",
-   "url": "https://jobs.chronicle.com/job/38045081/specialist-in-cooperative-extension-professor-of-cooperative-extension-artificial-intelligence/",
+   "title": "Research Scientist - NLP",
+   "org": "Mohamed bin Zayed University of Artificial Intelligence",
+   "location": "Sunnyvale, California, United States",
+   "url": "https://jobs.chronicle.com/job/38057712/research-scientist-nlp/",
    "sector": "academic",
-   "type": "Faculty",
-   "posted": "2026-09-29",
+   "type": "Research staff",
+   "posted": "2026-10-02",
    "source": "Chronicle Jobs"
   },
   {
