@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-04T14:59:22Z",
+ "generated": "2026-12-05T15:44:43Z",
  "conferences": [
   {
    "key": "nips",
@@ -2699,7 +2699,19 @@ window.CONF_DATA = {
      ]
     }
    ],
-   "estimate": null,
+   "estimate": {
+    "year": 2028,
+    "from_year": 2027,
+    "deadlines": [
+     {
+      "label": "Paper",
+      "note": "Stage 1: initial 6-page extended abstract submission",
+      "utc": "2027-12-05T11:59:59Z",
+      "local": "~Dec 05, 2027 (projected)"
+     }
+    ],
+    "link": null
+   },
    "rates": [
     {
      "year": 2021,
@@ -2739,20 +2751,6 @@ window.CONF_DATA = {
    ],
    "cycle": 1,
    "planning": [
-    {
-     "year": 2027,
-     "projected": false,
-     "link": "https://roboticsconference.org/",
-     "date": "July 6-11, 2027",
-     "deadlines": [
-      {
-       "label": "Paper",
-       "note": "Stage 1: initial 6-page extended abstract submission",
-       "utc": "2026-12-05T11:59:59Z",
-       "local": "2026-12-04 23:59 AoE"
-      }
-     ]
-    },
     {
      "year": 2028,
      "projected": true,
