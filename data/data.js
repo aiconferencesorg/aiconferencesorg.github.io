@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-06T15:46:34Z",
+ "generated": "2026-12-07T19:51:22Z",
  "conferences": [
   {
    "key": "nips",
@@ -1860,7 +1860,13 @@ window.CONF_DATA = {
        "local": "2027-01-04 23:59 UTC-12"
       }
      ],
-     "decisions": []
+     "decisions": [
+      {
+       "label": "",
+       "utc": "2027-05-08T11:59:59Z",
+       "local": "2027-05-07 23:59 UTC-12"
+      }
+     ]
     }
    ],
    "estimate": null,
@@ -2278,7 +2284,7 @@ window.CONF_DATA = {
     {
      "year": 2027,
      "link": "https://2027.eacl.org/",
-     "date": "March 9-14, 2027",
+     "date": "March 10-12, 2027",
      "place": "Athens, Greece",
      "deadlines": [
       {
@@ -3797,17 +3803,23 @@ window.CONF_DATA = {
      "place": "Athens, Greece",
      "deadlines": [
       {
+       "label": "Abstract",
+       "note": "Main track; phase 1 notification June 11; author response June 26-30.",
+       "utc": "2027-04-27T11:59:59Z",
+       "local": "2027-04-26 23:59 AoE"
+      },
+      {
        "label": "Paper",
-       "note": "",
-       "utc": "2027-04-15T11:59:59Z",
-       "local": "2027-04-14 23:59 AoE"
+       "note": "Main track; phase 1 notification June 11; author response June 26-30.",
+       "utc": "2027-05-01T11:59:59Z",
+       "local": "2027-04-30 23:59 AoE"
       }
      ],
      "decisions": [
       {
        "label": "",
-       "utc": "2027-07-16T11:59:59Z",
-       "local": "2027-07-15 23:59 AoE"
+       "utc": "2027-07-17T11:59:59Z",
+       "local": "2027-07-16 23:59 AoE"
       }
      ]
     }
@@ -3838,10 +3850,16 @@ window.CONF_DATA = {
      "date": "October 4-7, 2027",
      "deadlines": [
       {
+       "label": "Abstract",
+       "note": "Main track; phase 1 notification June 11; author response June 26-30.",
+       "utc": "2027-04-27T11:59:59Z",
+       "local": "2027-04-26 23:59 AoE"
+      },
+      {
        "label": "Paper",
-       "note": "",
-       "utc": "2027-04-15T11:59:59Z",
-       "local": "2027-04-14 23:59 AoE"
+       "note": "Main track; phase 1 notification June 11; author response June 26-30.",
+       "utc": "2027-05-01T11:59:59Z",
+       "local": "2027-04-30 23:59 AoE"
       }
      ]
     },
@@ -3853,10 +3871,16 @@ window.CONF_DATA = {
      "date": null,
      "deadlines": [
       {
+       "label": "Abstract",
+       "note": "Main track; phase 1 notification June 11; author response June 26-30.",
+       "utc": "2028-04-27T11:59:59Z",
+       "local": "2027-04-26 23:59 AoE"
+      },
+      {
        "label": "Paper",
-       "note": "",
-       "utc": "2028-04-15T11:59:59Z",
-       "local": "2027-04-14 23:59 AoE"
+       "note": "Main track; phase 1 notification June 11; author response June 26-30.",
+       "utc": "2028-05-01T11:59:59Z",
+       "local": "2027-04-30 23:59 AoE"
       }
      ]
     },
@@ -3868,10 +3892,16 @@ window.CONF_DATA = {
      "date": null,
      "deadlines": [
       {
+       "label": "Abstract",
+       "note": "Main track; phase 1 notification June 11; author response June 26-30.",
+       "utc": "2029-04-27T11:59:59Z",
+       "local": "2027-04-26 23:59 AoE"
+      },
+      {
        "label": "Paper",
-       "note": "",
-       "utc": "2029-04-15T11:59:59Z",
-       "local": "2027-04-14 23:59 AoE"
+       "note": "Main track; phase 1 notification June 11; author response June 26-30.",
+       "utc": "2029-05-01T11:59:59Z",
+       "local": "2027-04-30 23:59 AoE"
       }
      ]
     }
