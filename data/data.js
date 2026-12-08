@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-07T19:51:22Z",
+ "generated": "2026-12-08T18:43:09Z",
  "conferences": [
   {
    "key": "nips",
@@ -3708,12 +3708,6 @@ window.CONF_DATA = {
      "link": "https://icaps27.icaps-conference.org/",
      "date": "June 30 - July 2, 2027",
      "deadlines": [
-      {
-       "label": "Abstract",
-       "note": "",
-       "utc": "2026-12-08T11:59:59Z",
-       "local": "2026-12-07 23:59 UTC-12"
-      },
       {
        "label": "Paper",
        "note": "",
