@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-10T23:01:13Z",
+ "generated": "2026-12-11T23:41:39Z",
  "conferences": [
   {
    "key": "nips",
@@ -3656,8 +3656,8 @@ window.CONF_DATA = {
      "decisions": [
       {
        "label": "",
-       "utc": "2027-02-27T11:59:59Z",
-       "local": "2027-02-26 23:59 UTC-12"
+       "utc": "2027-03-20T11:59:59Z",
+       "local": "2027-03-19 23:59 UTC-12"
       }
      ]
     }
