@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
- "generated": "2026-12-11T23:41:40Z",
+ "generated": "2026-12-12T22:25:44Z",
  "boards": [
   {
    "name": "Anthropic",
@@ -171,12 +171,12 @@ window.JOBS_DATA = {
  "academic_sources": [
   "Chronicle Jobs"
  ],
- "academic_feed_count": 43,
+ "academic_feed_count": 42,
  "jobs": [
   {
    "title": "Applied AI Architect,Cybersecurity",
-   "location": "Singapore",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
+   "location": "Sydney, Australia",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
    "posted": "2026-12-11",
    "org": "Anthropic",
    "sector": "industry",
@@ -185,8 +185,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Applied AI Architect,Cybersecurity",
-   "location": "Sydney, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
    "posted": "2026-12-11",
    "org": "Anthropic",
    "sector": "industry",
@@ -225,8 +225,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Security Architect, Applied AI",
-   "location": "Munich, Germany",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507180008",
+   "location": "London, UK",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507184008",
    "posted": "2026-12-10",
    "org": "Anthropic",
    "sector": "industry",
@@ -235,8 +235,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Security Architect, Applied AI",
-   "location": "London, UK",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507184008",
+   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507180008",
    "posted": "2026-12-10",
    "org": "Anthropic",
    "sector": "industry",
@@ -665,8 +665,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Regional Research Economist, Economic Research",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008",
+   "location": "Tokyo, Japan",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
    "posted": "2026-10-22",
    "org": "Anthropic",
    "sector": "industry",
@@ -695,8 +695,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Regional Research Economist, Economic Research",
-   "location": "Tokyo, Japan",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008",
    "posted": "2026-10-22",
    "org": "Anthropic",
    "sector": "industry",
@@ -1025,8 +1025,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Senior Machine Learning Tracking Engineer",
-   "location": "Broomfield, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007",
+   "location": "Waltham, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
    "posted": "2026-12-09",
    "org": "Anduril",
    "sector": "industry",
@@ -1035,8 +1035,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Senior Machine Learning Tracking Engineer",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
+   "location": "Broomfield, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007",
    "posted": "2026-12-09",
    "org": "Anduril",
    "sector": "industry",
@@ -1315,8 +1315,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "SG&A Talent, Planning & Strategy Lead",
-   "location": "Boston, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5293781007?gh_jid=5293781007",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5289990007?gh_jid=5289990007",
    "posted": "2026-11-12",
    "org": "Anduril",
    "sector": "industry",
@@ -1335,8 +1335,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "SG&A Talent, Planning & Strategy Lead",
-   "location": "Costa Mesa, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5289990007?gh_jid=5289990007",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5293781007?gh_jid=5293781007",
    "posted": "2026-11-12",
    "org": "Anduril",
    "sector": "industry",
@@ -5975,6 +5975,16 @@ window.JOBS_DATA = {
   },
   {
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "location": "Remote - Sweden",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+   "posted": "2026-10-15",
+   "org": "Databricks",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "location": "Amsterdam, Netherlands",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-10-15",
@@ -5997,16 +6007,6 @@ window.JOBS_DATA = {
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "location": "Remote - Germany",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
-   "posted": "2026-10-15",
-   "org": "Databricks",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Sweden",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
    "posted": "2026-10-15",
    "org": "Databricks",
    "sector": "industry",
@@ -6145,8 +6145,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Specialist Solutions Architect - AI/ML",
-   "location": "Mumbai, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
+   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
    "posted": "2026-06-16",
    "org": "Databricks",
    "sector": "industry",
@@ -6155,8 +6155,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Specialist Solutions Architect - AI/ML",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
+   "location": "Mumbai, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
    "posted": "2026-06-16",
    "org": "Databricks",
    "sector": "industry",
@@ -6185,8 +6185,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Technical Support Engineer (Inference)",
-   "location": "New York, NY ",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5311304007",
+   "location": "San Francisco ",
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5311305007",
    "posted": "2026-11-30",
    "org": "Together AI",
    "sector": "industry",
@@ -6195,8 +6195,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Technical Support Engineer (Inference)",
-   "location": "San Francisco ",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5311305007",
+   "location": "New York, NY ",
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5311304007",
    "posted": "2026-11-30",
    "org": "Together AI",
    "sector": "industry",
@@ -6352,6 +6352,36 @@ window.JOBS_DATA = {
    "sector": "industry",
    "type": "Engineering",
    "source": "greenhouse"
+  },
+  {
+   "title": "Applied Scientist, Amazon Agentic WorkSpaces",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10627427/applied-scientist-amazon-agentic-workspaces",
+   "posted": "2026-12-12",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
+   "title": "Senior Applied Scientist, Sandstone",
+   "location": "San Diego, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10627452/senior-applied-scientist-sandstone",
+   "posted": "2026-12-12",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
+   "title": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference",
+   "location": "Cupertino, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference",
+   "posted": "2026-12-12",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "amazon"
   },
   {
    "title": "Applied Scientist- Simulation, Fauna",
@@ -6924,36 +6954,6 @@ window.JOBS_DATA = {
    "source": "amazon"
   },
   {
-   "title": "Applied Scientist, Fauna",
-   "location": "Bellevue, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10620667/applied-scientist-fauna",
-   "posted": "2026-12-04",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Research",
-   "source": "amazon"
-  },
-  {
-   "title": "Applied Scientist II, Amazon Customer Service",
-   "location": "Santa Clara, California, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10621452/applied-scientist-ii-amazon-customer-service",
-   "posted": "2026-12-04",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Research",
-   "source": "amazon"
-  },
-  {
-   "title": "Applied Scientist III - AMZ9898360",
-   "location": "Seattle, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10620894/applied-scientist-iii-amz9898360",
-   "posted": "2026-12-04",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Research",
-   "source": "amazon"
-  },
-  {
    "title": "Assistant or Associate Professor in Mechatronics & Robotics",
    "org": "University of Alberta",
    "location": "Edmonton, Alberta",
@@ -7268,16 +7268,6 @@ window.JOBS_DATA = {
    "org": "Mohamed bin Zayed University of Artificial Intelligence",
    "location": "Abu Dhabi, UAE",
    "url": "https://jobs.chronicle.com/job/38051285/assistant-associate-professor-faculty-positions-in-robotics-physical-ai-fields-robotics/",
-   "sector": "academic",
-   "type": "Faculty",
-   "posted": "2026-10-14",
-   "source": "Chronicle Jobs"
-  },
-  {
-   "title": "Open Rank Teaching Faculty Positions \u2013 Master in Applied Artificial Intelligence Program",
-   "org": "Mohamed bin Zayed University of Artificial Intelligence",
-   "location": "Abu Dhabi, UAE",
-   "url": "https://jobs.chronicle.com/job/38051290/open-rank-teaching-faculty-positions-master-in-applied-artificial-intelligence-program/",
    "sector": "academic",
    "type": "Faculty",
    "posted": "2026-10-14",

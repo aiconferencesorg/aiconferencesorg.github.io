@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-11T23:41:39Z",
+ "generated": "2026-12-12T22:25:43Z",
  "conferences": [
   {
    "key": "nips",
@@ -3318,7 +3318,31 @@ window.CONF_DATA = {
      ]
     }
    ],
-   "estimate": null,
+   "estimate": {
+    "year": 2028,
+    "from_year": 2027,
+    "deadlines": [
+     {
+      "label": "Abstract \u00b7 Main track",
+      "note": "",
+      "utc": "2027-10-02T11:59:59Z",
+      "local": "~Oct 02, 2027 (projected)"
+     },
+     {
+      "label": "Paper \u00b7 Main track",
+      "note": "",
+      "utc": "2027-10-09T11:59:59Z",
+      "local": "~Oct 09, 2027 (projected)"
+     },
+     {
+      "label": "Paper",
+      "note": "AAAI fast track; eligible AAAI-27 Main Technical Track resubmissions only",
+      "utc": "2027-12-12T11:59:59Z",
+      "local": "~Dec 12, 2027 (projected)"
+     }
+    ],
+    "link": null
+   },
    "rates": [
     {
      "year": 2021,
@@ -3365,20 +3389,6 @@ window.CONF_DATA = {
    ],
    "cycle": 1,
    "planning": [
-    {
-     "year": 2027,
-     "projected": false,
-     "link": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
-     "date": "May 3-7, 2027",
-     "deadlines": [
-      {
-       "label": "Paper",
-       "note": "AAAI fast track; eligible AAAI-27 Main Technical Track resubmissions only",
-       "utc": "2026-12-12T11:59:59Z",
-       "local": "2026-12-11 23:59 AoE"
-      }
-     ]
-    },
     {
      "year": 2028,
      "projected": true,
