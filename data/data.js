@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-12T22:25:43Z",
+ "generated": "2026-12-13T21:52:55Z",
  "conferences": [
   {
    "key": "nips",
@@ -639,21 +639,6 @@ window.CONF_DATA = {
    "dblp": "uai",
    "editions": [
     {
-     "year": 2025,
-     "link": "https://www.auai.org/uai2025/",
-     "date": "July 22-24, 2025",
-     "place": "Rio de Janeiro, Brazil (Hybrid)",
-     "deadlines": [
-      {
-       "label": "Paper",
-       "note": "",
-       "utc": "2025-02-11T11:59:59Z",
-       "local": "2025-02-10 23:59 AoE"
-      }
-     ],
-     "decisions": []
-    },
-    {
      "year": 2026,
      "link": "https://www.auai.org/uai2026/",
      "date": "August 18-20, 2026",
@@ -666,6 +651,14 @@ window.CONF_DATA = {
        "local": "2026-02-25 23:59 AoE"
       }
      ],
+     "decisions": []
+    },
+    {
+     "year": 2027,
+     "link": "https://www.auai.org/uai2027/",
+     "date": "August 17-19, 2027",
+     "place": "Toronto, Canada",
+     "deadlines": [],
      "decisions": []
     }
    ],
@@ -680,7 +673,7 @@ window.CONF_DATA = {
       "local": "~Feb 26, 2027 (projected)"
      }
     ],
-    "link": null
+    "link": "https://www.auai.org/uai2027/"
    },
    "rates": [
     {
