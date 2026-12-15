@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-13T21:52:55Z",
+ "generated": "2026-12-15T02:04:02Z",
  "conferences": [
   {
    "key": "nips",
@@ -658,23 +658,24 @@ window.CONF_DATA = {
      "link": "https://www.auai.org/uai2027/",
      "date": "August 17-19, 2027",
      "place": "Toronto, Canada",
-     "deadlines": [],
-     "decisions": []
+     "deadlines": [
+      {
+       "label": "Paper",
+       "note": "",
+       "utc": "2027-02-27T11:59:59Z",
+       "local": "2027-02-26 23:59 AoE"
+      }
+     ],
+     "decisions": [
+      {
+       "label": "",
+       "utc": "2027-06-02T11:59:59Z",
+       "local": "2027-06-01 23:59 AoE"
+      }
+     ]
     }
    ],
-   "estimate": {
-    "year": 2027,
-    "from_year": 2026,
-    "deadlines": [
-     {
-      "label": "Paper",
-      "note": "",
-      "utc": "2027-02-26T11:59:59Z",
-      "local": "~Feb 26, 2027 (projected)"
-     }
-    ],
-    "link": "https://www.auai.org/uai2027/"
-   },
+   "estimate": null,
    "rates": [
     {
      "year": 2021,
@@ -702,31 +703,45 @@ window.CONF_DATA = {
    "planning": [
     {
      "year": 2027,
-     "projected": true,
-     "from_year": 2026,
-     "link": null,
-     "date": null,
+     "projected": false,
+     "link": "https://www.auai.org/uai2027/",
+     "date": "August 17-19, 2027",
      "deadlines": [
       {
        "label": "Paper",
        "note": "",
-       "utc": "2027-02-26T11:59:59Z",
-       "local": "2026-02-25 23:59 AoE"
+       "utc": "2027-02-27T11:59:59Z",
+       "local": "2027-02-26 23:59 AoE"
       }
      ]
     },
     {
      "year": 2028,
      "projected": true,
-     "from_year": 2026,
+     "from_year": 2027,
      "link": null,
      "date": null,
      "deadlines": [
       {
        "label": "Paper",
        "note": "",
-       "utc": "2028-02-26T11:59:59Z",
-       "local": "2026-02-25 23:59 AoE"
+       "utc": "2028-02-27T11:59:59Z",
+       "local": "2027-02-26 23:59 AoE"
+      }
+     ]
+    },
+    {
+     "year": 2029,
+     "projected": true,
+     "from_year": 2027,
+     "link": null,
+     "date": null,
+     "deadlines": [
+      {
+       "label": "Paper",
+       "note": "",
+       "utc": "2029-02-27T11:59:59Z",
+       "local": "2027-02-26 23:59 AoE"
       }
      ]
     }

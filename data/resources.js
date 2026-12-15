@@ -1,5 +1,5 @@
 window.RESOURCES_DATA = {
- "generated": "2026-12-13T21:53:17Z",
+ "generated": "2026-12-15T02:04:15Z",
  "years": [
   "2026",
   "2025",
@@ -18,7 +18,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "OpenDCAI/DataFlex",
-       "stars": 4051,
+       "stars": 4066,
        "desc": "[NeurIPS 2026] DataFlex: A Unified Benchmark and Evaluation Platform for Data-Centric Training of Large Language Models",
        "kind": "data",
        "real": false,
@@ -26,7 +26,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "wuyoscar/Internal-Safety-Collapse",
-       "stars": 2330,
+       "stars": 2632,
        "desc": "[NeurIPS 2026] Safety failures in coding agents and frontier LLMs. Reproducible workspaces for studying when AI agents generate unsafe data during task completion.",
        "kind": "code",
        "real": false,
@@ -66,7 +66,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "NVlabs/SpatialClaw",
-       "stars": 501,
+       "stars": 503,
        "desc": "[NeurIPS 2026] SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning",
        "kind": "code",
        "real": false,
@@ -90,7 +90,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Anttwo/Surflo",
-       "stars": 472,
+       "stars": 473,
        "desc": "[NeurIPS 2026 - Oral] Official implementation of Surflo: Consistent 3D Surface Flow Model with Global State.",
        "kind": "code",
        "real": false,
@@ -119,7 +119,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "manycore-research/SpatialLM",
-       "stars": 5198,
+       "stars": 5200,
        "desc": "[NeurIPS 2025] SpatialLM: Training Large Language Models for Structured Indoor Modeling",
        "kind": "code",
        "real": false,
@@ -135,7 +135,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "guandeh17/Self-Forcing",
-       "stars": 3578,
+       "stars": 3577,
        "desc": "Official codebase for \"Self Forcing: Bridging Training and Inference in Autoregressive Video Diffusion\" (NeurIPS 2025 Spotlight)",
        "kind": "code",
        "real": false,
@@ -151,7 +151,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "sunsmarterjie/yolov12",
-       "stars": 2980,
+       "stars": 2981,
        "desc": "[NeurIPS 2025] YOLOv12: Attention-Centric Real-Time Object Detectors",
        "kind": "code",
        "real": false,
@@ -159,7 +159,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "OmniSVG/OmniSVG",
-       "stars": 2693,
+       "stars": 2692,
        "desc": "[NeurIPS 2025] OmniSVG is the first family of end-to-end multimodal SVG generators that leverage pre-trained Vision-Language Models (VLMs), capable of generating complex and detailed SVGs, from simple icons to intricate anime characters.",
        "kind": "code",
        "real": false,
@@ -167,7 +167,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "yifan123/flow_grpo",
-       "stars": 2616,
+       "stars": 2618,
        "desc": "[NeurIPS 2025] An official implementation of Flow-GRPO: Training Flow Matching Models via Online RL",
        "kind": "code",
        "real": false,
@@ -175,7 +175,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "wgsxm/PartCrafter",
-       "stars": 2552,
+       "stars": 2553,
        "desc": "[NeurIPS 2025] PartCrafter: Structured 3D Mesh Generation via Compositional Latent Diffusion Transformers",
        "kind": "code",
        "real": false,
@@ -207,7 +207,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "facebookresearch/MetaCLIP",
-       "stars": 1857,
+       "stars": 1859,
        "desc": "NeurIPS 2025 Spotlight; ICLR2024 Spotlight; CVPR 2024; EMNLP 2024",
        "kind": "code",
        "real": false,
@@ -220,7 +220,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "SWE-agent/SWE-agent",
-       "stars": 20975,
+       "stars": 20983,
        "desc": "SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]",
        "kind": "code",
        "real": false,
@@ -228,7 +228,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "THU-MIG/yolov10",
-       "stars": 11345,
+       "stars": 11344,
        "desc": "YOLOv10: Real-Time End-to-End Object Detection [NeurIPS 2024]",
        "kind": "code",
        "real": false,
@@ -236,7 +236,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "DepthAnything/Depth-Anything-V2",
-       "stars": 9321,
+       "stars": 9330,
        "desc": "[NeurIPS 2024] Depth Anything V2. A More Capable Foundation Model for Monocular Depth Estimation",
        "kind": "code",
        "real": false,
@@ -252,7 +252,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "HVision-NKU/StoryDiffusion",
-       "stars": 6513,
+       "stars": 6514,
        "desc": "Accepted as [NeurIPS 2024] Spotlight Presentation Paper",
        "kind": "code",
        "real": false,
@@ -276,7 +276,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "xlang-ai/OSWorld",
-       "stars": 3297,
+       "stars": 3300,
        "desc": "[NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
        "kind": "data",
        "real": false,
@@ -292,7 +292,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Thinklab-SJTU/Bench2Drive",
-       "stars": 1986,
+       "stars": 1987,
        "desc": "[NeurIPS 2024 Datasets and Benchmarks Track] Closed-Loop E2E-AD Benchmark Enhanced by World Model RL Expert",
        "kind": "data",
        "real": false,
@@ -300,7 +300,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "tianweiy/DMD2",
-       "stars": 1487,
+       "stars": 1488,
        "desc": "(NeurIPS 2024 Oral 🔥) Improved Distribution Matching Distillation for Fast Image Synthesis",
        "kind": "code",
        "real": false,
@@ -329,7 +329,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "RoboTwin-Platform/RoboTwin",
-       "stars": 3121,
+       "stars": 3124,
        "desc": "[ICML 2026] RoboTwin 2.0 Offical Code Repo",
        "kind": "code",
        "real": false,
@@ -337,7 +337,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "showlab/Code2Video",
-       "stars": 2533,
+       "stars": 2539,
        "desc": "[ICML 2026] Video generation via code",
        "kind": "code",
        "real": false,
@@ -345,7 +345,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "SamsungLabs/LittleBit",
-       "stars": 1301,
+       "stars": 1311,
        "desc": "Official implementation of LittleBit (NeurIPS 2025) and its follow-up LittleBit-2 (ICML 2026)",
        "kind": "code",
        "real": false,
@@ -361,7 +361,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Gen-Verse/LatentMAS",
-       "stars": 1222,
+       "stars": 1225,
        "desc": "[ICML 2026 Spotlight] Latent Collaboration in Multi-Agent Systems",
        "kind": "code",
        "real": false,
@@ -369,7 +369,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "NVIDIA/DreamDojo",
-       "stars": 1137,
+       "stars": 1139,
        "desc": "Official Codebase for \"DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos\" (ICML 2026)",
        "kind": "code",
        "real": false,
@@ -377,7 +377,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "thu-ml/Causal-Forcing",
-       "stars": 1047,
+       "stars": 1048,
        "desc": "[ICML 2026] Official codebase for \"Causal Forcing: Autoregressive Diffusion Distillation Done Right for High-Quality Real-Time Interactive Video Generation\" & Causal Forcing++",
        "kind": "code",
        "real": false,
@@ -385,7 +385,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "capgym/cap-x",
-       "stars": 977,
+       "stars": 978,
        "desc": "[ICML 2026] A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation",
        "kind": "data",
        "real": false,
@@ -393,7 +393,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "jushengzhang/CE-Graph",
-       "stars": 693,
+       "stars": 714,
        "desc": "CE-Graph: Failure-Driven Workflow Refinement (ICML 2026). Reference implementation, benchmark runners, and reproducible examples.",
        "kind": "data",
        "real": false,
@@ -417,7 +417,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "nepfaff/scenesmith",
-       "stars": 666,
+       "stars": 668,
        "desc": "Code for \"SceneSmith: Agentic Generation of Simulation-Ready Indoor Scenes\", ICML 2026 Spotlight",
        "kind": "code",
        "real": false,
@@ -438,7 +438,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "bowang-lab/MedRAX",
-       "stars": 1259,
+       "stars": 1260,
        "desc": "MedRAX: Medical Reasoning Agent for Chest X-ray - ICML 2025",
        "kind": "code",
        "real": false,
@@ -454,7 +454,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "SWE-Gym/SWE-Gym",
-       "stars": 778,
+       "stars": 779,
        "desc": "Code for Paper: Training Software Engineering Agents and Verifiers with SWE-Gym [ICML 2025]",
        "kind": "data",
        "real": false,
@@ -531,7 +531,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "hustvl/Vim",
-       "stars": 3911,
+       "stars": 3910,
        "desc": "[ICML 2024] Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model",
        "kind": "code",
        "real": false,
@@ -547,7 +547,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "SqueezeAILab/LLMCompiler",
-       "stars": 1905,
+       "stars": 1904,
        "desc": "[ICML 2024] LLMCompiler: An LLM Compiler for Parallel Function Calling",
        "kind": "code",
        "real": false,
@@ -640,7 +640,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "roboflow/rf-detr",
-       "stars": 10318,
+       "stars": 10327,
        "desc": "RF-DETR is a real-time object detection and segmentation model architecture developed by Roboflow, SOTA on COCO, designed for fine-tuning. [ICLR 2026]",
        "kind": "code",
        "real": false,
@@ -672,7 +672,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "hustvl/VAD",
-       "stars": 1401,
+       "stars": 1403,
        "desc": "[ICCV 2023 & ICLR 2026] VAD: Vectorized Scene Representation for Efficient Autonomous Driving",
        "kind": "code",
        "real": false,
@@ -696,7 +696,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "zjunlp/LightMem",
-       "stars": 1236,
+       "stars": 1237,
        "desc": "[ICLR 2026] LightMem: Lightweight and Efficient Memory-Augmented Generation",
        "kind": "code",
        "real": false,
@@ -712,7 +712,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "RUC-NLPIR/ARPO",
-       "stars": 1149,
+       "stars": 1150,
        "desc": "[ICLR 2026] Agentic Reinforced Policy Optimization (ARPO)",
        "kind": "code",
        "real": false,
@@ -741,7 +741,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "nunchux-ai/nunchaku",
-       "stars": 3972,
+       "stars": 3971,
        "desc": "[ICLR2025 Spotlight] SVDQuant: Absorbing Outliers by Low-Rank Components for 4-Bit Diffusion Models",
        "kind": "code",
        "real": false,
@@ -757,7 +757,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Peterande/D-FINE",
-       "stars": 3440,
+       "stars": 3443,
        "desc": "D-FINE: Redefine Regression Task of DETRs as Fine-grained Distribution Refinement  [ICLR 2025 Spotlight]",
        "kind": "code",
        "real": false,
@@ -781,7 +781,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Zheng-Chong/CatVTON-Page",
-       "stars": 1912,
+       "stars": 1911,
        "desc": "[ICLR 2025] CatVTON is a simple and efficient virtual try-on diffusion model with 1) Lightweight Network (899.06M parameters totally), 2) Parameter-Efficient Training (49.57M parameters trainable) and 3) Simplified Inference (< 8G VRAM for ",
        "kind": "code",
        "real": false,
@@ -813,7 +813,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Linketic/CityGaussian",
-       "stars": 1297,
+       "stars": 1298,
        "desc": "[ECCV`24&ICLR`25] CityGaussian Series for High-quality Large-Scale Scene Reconstruction with Gaussians",
        "kind": "code",
        "real": false,
@@ -821,7 +821,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "xiaowu0162/LongMemEval",
-       "stars": 1278,
+       "stars": 1280,
        "desc": "Benchmarking Chat Assistants on Long-Term Interactive Memory (ICLR 2025)",
        "kind": "data",
        "real": false,
@@ -898,7 +898,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "thuml/iTransformer",
-       "stars": 2258,
+       "stars": 2259,
        "desc": "Official implementation for \"iTransformer: Inverted Transformers Are Effective for Time Series Forecasting\" (ICLR 2024 Spotlight)",
        "kind": "code",
        "real": false,
@@ -1200,17 +1200,17 @@ window.RESOURCES_DATA = {
        "award": null
       },
       {
-       "repo": "HySonLab/EquiMesh",
-       "stars": 12,
-       "desc": "E(3)-Equivariant Mesh Neural Networks (AISTATS 2024)",
+       "repo": "GreatDrake/reparameterized-volume-sampling",
+       "stars": 13,
+       "desc": "Official code for Differentiable Rendering with Reparameterized Volume Sampling (AISTATS 2024)",
        "kind": "code",
        "real": false,
        "award": null
       },
       {
-       "repo": "GreatDrake/reparameterized-volume-sampling",
+       "repo": "HySonLab/EquiMesh",
        "stars": 12,
-       "desc": "Official code for Differentiable Rendering with Reparameterized Volume Sampling (AISTATS 2024)",
+       "desc": "E(3)-Equivariant Mesh Neural Networks (AISTATS 2024)",
        "kind": "code",
        "real": false,
        "award": null
@@ -1353,7 +1353,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "Human-Agent-Society/CORAL",
-       "stars": 1197,
+       "stars": 1202,
        "desc": "Open-source autoresearch powered by autonomous coding agents. Run Claude Code, OpenCode, and Codex with grading, shared knowledge, and multi-agent evolution. Accepted at COLM 2026.",
        "kind": "code",
        "real": false,
@@ -1441,7 +1441,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Zhang-Henry/CoEvoSkills",
-       "stars": 99,
+       "stars": 100,
        "desc": "CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification — COLM 2026",
        "kind": "code",
        "real": false,
@@ -1462,7 +1462,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "R2E-Gym/R2E-Gym",
-       "stars": 355,
+       "stars": 356,
        "desc": "[COLM 2025] Official repository for R2E-Gym: Procedural Environment Generation and Hybrid Verifiers for Scaling Open-Weights SWE Agents",
        "kind": "data",
        "real": false,
@@ -1470,7 +1470,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Victorwz/Open-Qwen2VL",
-       "stars": 318,
+       "stars": 319,
        "desc": "[COLM 2025] Open-Qwen2VL: Compute-Efficient Pre-Training of Fully-Open Multimodal LLMs on Academic Resources",
        "kind": "code",
        "real": false,
@@ -1555,7 +1555,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "xlang-ai/OpenAgents",
-       "stars": 4867,
+       "stars": 4868,
        "desc": "[COLM 2024] OpenAgents: An Open Platform for Language Agents in the Wild",
        "kind": "code",
        "real": true,
@@ -1563,7 +1563,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "evalplus/evalplus",
-       "stars": 1851,
+       "stars": 1852,
        "desc": "Rigourous evaluation of LLM-synthesized code - NeurIPS 2023 & COLM 2024",
        "kind": "code",
        "real": false,
@@ -1664,7 +1664,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "facebookresearch/vggt-omega",
-       "stars": 4843,
+       "stars": 4849,
        "desc": "[CVPR 2026 Oral] VGGT Omega",
        "kind": "code",
        "real": false,
@@ -1672,7 +1672,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "GVCLab/PersonaLive",
-       "stars": 4330,
+       "stars": 4342,
        "desc": "[CVPR 2026] PersonaLive! : Expressive Portrait Image Animation for Live Streaming",
        "kind": "code",
        "real": false,
@@ -1680,7 +1680,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Hunyuan-PromptEnhancer/PromptEnhancer",
-       "stars": 3818,
+       "stars": 3819,
        "desc": "[CVPR 2026] PromptEnhancer is a prompt-rewriting tool, refining prompts into clearer, structured versions for better image generation.",
        "kind": "code",
        "real": false,
@@ -1688,7 +1688,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "OpenImagingLab/FlashVSR",
-       "stars": 1996,
+       "stars": 1997,
        "desc": "[CVPR 2026] Towards Real-Time Diffusion-Based Streaming Video Super-Resolution — An efficient one-step diffusion framework for streaming VSR with locality-constrained sparse attention and a tiny conditional decoder.",
        "kind": "code",
        "real": false,
@@ -1696,7 +1696,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "NVlabs/Fast-FoundationStereo",
-       "stars": 1656,
+       "stars": 1659,
        "desc": "[CVPR 2026] Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching",
        "kind": "code",
        "real": false,
@@ -1720,7 +1720,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "zju3dv/InfiniDepth",
-       "stars": 1111,
+       "stars": 1110,
        "desc": "[CVPR 2026] InfiniDepth: Arbitrary-Resolution and Fine-Grained Depth Estimation with Neural Implicit Fields",
        "kind": "code",
        "real": false,
@@ -1752,7 +1752,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "zhaoyang97/Paper-Notes",
-       "stars": 2525,
+       "stars": 2527,
        "desc": "📚 数千篇 AI、LLM、NLP、CV 顶会论文解读，每篇 5 分钟读懂核心思想。",
        "kind": "list",
        "real": false,
@@ -1765,7 +1765,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "facebookresearch/vggt",
-       "stars": 14760,
+       "stars": 14768,
        "desc": "[CVPR 2025 Best Paper Award] VGGT: Visual Geometry Grounded Transformer",
        "kind": "code",
        "real": false,
@@ -1773,7 +1773,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "apple-aiml-research/ml-fastvlm",
-       "stars": 7462,
+       "stars": 7464,
        "desc": "This repository contains the official implementation of \"FastVLM: Efficient Vision Encoding for Vision Language Models\" - CVPR 2025",
        "kind": "code",
        "real": false,
@@ -1781,7 +1781,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "antgroup/echomimic_v2",
-       "stars": 4699,
+       "stars": 4702,
        "desc": "[CVPR 2025] EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation",
        "kind": "code",
        "real": false,
@@ -1813,7 +1813,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "hkchengrex/MMAudio",
-       "stars": 2399,
+       "stars": 2404,
        "desc": "[CVPR 2025] MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis",
        "kind": "code",
        "real": false,
@@ -1821,7 +1821,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "DepthAnything/Video-Depth-Anything",
-       "stars": 2392,
+       "stars": 2393,
        "desc": "[CVPR 2025 Highlight] Video Depth Anything: Consistent Depth Estimation for Super-Long Videos",
        "kind": "code",
        "real": false,
@@ -1829,7 +1829,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "NVlabs/MambaVision",
-       "stars": 2256,
+       "stars": 2257,
        "desc": "[CVPR 2025] Official PyTorch Implementation of MambaVision: A Hybrid Mamba-Transformer Vision Backbone",
        "kind": "code",
        "real": false,
@@ -1837,7 +1837,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "opendatalab/OmniDocBench",
-       "stars": 2221,
+       "stars": 2222,
        "desc": "[CVPR 2025] A Comprehensive Benchmark for Document Parsing and Evaluation",
        "kind": "data",
        "real": false,
@@ -1853,7 +1853,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Kobaayyy/Awesome-CVPR2026-CVPR2025-CVPR2024-CVPR2021-CVPR2020-Low-Level-Vision",
-       "stars": 1764,
+       "stars": 1763,
        "desc": "A Collection of Papers and Codes for CVPR2026/CVPR2025/CVPR2024/CVPR2021/CVPR2020 Low Level Vision",
        "kind": "list",
        "real": false,
@@ -1882,7 +1882,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "TencentARC/PhotoMaker",
-       "stars": 10083,
+       "stars": 10084,
        "desc": "PhotoMaker [CVPR 2024]",
        "kind": "code",
        "real": false,
@@ -1890,7 +1890,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "LiheYoung/Depth-Anything",
-       "stars": 8269,
+       "stars": 8272,
        "desc": "[CVPR 2024] Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data. Foundation Model for Monocular Depth Estimation",
        "kind": "code",
        "real": false,
@@ -1898,7 +1898,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "AILab-CVC/YOLO-World",
-       "stars": 6634,
+       "stars": 6635,
        "desc": "[CVPR 2024] Real-Time Open-Vocabulary Object Detection",
        "kind": "code",
        "real": false,
@@ -1906,7 +1906,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "lyuwenyu/RT-DETR",
-       "stars": 5723,
+       "stars": 5726,
        "desc": "[CVPR 2024] Official RT-DETR (RTDETR paddle pytorch), Real-Time DEtection TRansformer, DETRs Beat YOLOs on Real-time Object Detection. 🔥 🔥 🔥",
        "kind": "code",
        "real": false,
@@ -1914,7 +1914,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "hustvl/4DGaussians",
-       "stars": 4069,
+       "stars": 4070,
        "desc": "[CVPR 2024] 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering",
        "kind": "code",
        "real": false,
@@ -1922,7 +1922,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "NVlabs/FoundationPose",
-       "stars": 3749,
+       "stars": 3750,
        "desc": "[CVPR 2024 Highlight] FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects",
        "kind": "code",
        "real": false,
@@ -1930,7 +1930,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Anttwo/SuGaR",
-       "stars": 3589,
+       "stars": 3588,
        "desc": "[CVPR 2024] Official PyTorch implementation of SuGaR: Surface-Aligned Gaussian Splatting for Efficient 3D Mesh Reconstruction and High-Quality Mesh Rendering",
        "kind": "code",
        "real": false,
@@ -1954,7 +1954,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "extreme-assistant/CVPR2024-Paper-Code-Interpretation",
-       "stars": 12458,
+       "stars": 12459,
        "desc": "cvpr2024/cvpr2023/cvpr2022/cvpr2021/cvpr2020/cvpr2019/cvpr2018/cvpr2017 论文/代码/解读/直播合集，极市团队整理",
        "kind": "list",
        "real": false,
@@ -1975,7 +1975,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "ali-vilab/VACE",
-       "stars": 4095,
+       "stars": 4098,
        "desc": "[ICCV 2025] Official implementations for paper: VACE: All-in-One Video Creation and Editing",
        "kind": "code",
        "real": false,
@@ -1991,7 +1991,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "THU-MIG/yoloe",
-       "stars": 2359,
+       "stars": 2360,
        "desc": "YOLOE: Real-Time Seeing Anything [ICCV 2025]",
        "kind": "code",
        "real": false,
@@ -2007,7 +2007,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Yuanshi9815/OminiControl",
-       "stars": 1962,
+       "stars": 1963,
        "desc": "[ICCV 2025 Highlight] OminiControl: Minimal and Universal Control for Diffusion Transformer",
        "kind": "code",
        "real": false,
@@ -2015,7 +2015,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "AvaLovelace1/BrickGPT",
-       "stars": 1740,
+       "stars": 1739,
        "desc": "[ICCV 2025 Best Paper] Official repository for BrickGPT, the first approach for generating physically stable toy brick models from text prompts.",
        "kind": "code",
        "real": false,
@@ -2047,7 +2047,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "huanngzh/MV-Adapter",
-       "stars": 1305,
+       "stars": 1306,
        "desc": "[ICCV 2025] Official impl. of \"MV-Adapter: Multi-view Consistent Image Generation Made Easy\"",
        "kind": "code",
        "real": false,
@@ -2084,7 +2084,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "Robbyant/lingbot-map",
-       "stars": 19623,
+       "stars": 19635,
        "desc": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
        "kind": "code",
        "real": false,
@@ -2092,7 +2092,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Alibaba-Quark/LiveAvatar",
-       "stars": 2583,
+       "stars": 2586,
        "desc": "[ECCV 2026 Spotlight] Implementation of \"Live Avatar: Streaming Real-time Audio-Driven Avatar Generation with Infinite Length\"",
        "kind": "code",
        "real": false,
@@ -2148,7 +2148,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "ginwind/VLA-JEPA",
-       "stars": 639,
+       "stars": 640,
        "desc": "[ECCV 2026] VLA-JEPA: Enhancing Vision-Language-Action Model with Latent World Model",
        "kind": "code",
        "real": false,
@@ -2164,7 +2164,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "amusi/ECCV2026-Papers-with-Code",
-       "stars": 2287,
+       "stars": 2288,
        "desc": "ECCV 2026 论文和开源项目合集，同时欢迎各位大佬提交issue，分享ECCV 2026论文和开源项目",
        "kind": "list",
        "real": false,
@@ -2185,7 +2185,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "IDEA-Research/GroundingDINO",
-       "stars": 10799,
+       "stars": 10802,
        "desc": "[ECCV 2024] Official implementation of the paper \"Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection\"",
        "kind": "code",
        "real": false,
@@ -2201,7 +2201,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "XPixelGroup/DiffBIR",
-       "stars": 4126,
+       "stars": 4127,
        "desc": "[ECCV 2024] codes of DiffBIR: Towards Blind Image Restoration with Generative Diffusion Prior",
        "kind": "code",
        "real": false,
@@ -2209,7 +2209,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Doubiiu/DynamiCrafter",
-       "stars": 3007,
+       "stars": 3005,
        "desc": "[ECCV 2024, Oral] DynamiCrafter: Animating Open-domain Images with Video Diffusion Priors",
        "kind": "code",
        "real": false,
@@ -2249,7 +2249,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "zju3dv/street_gaussians",
-       "stars": 1428,
+       "stars": 1429,
        "desc": "[ECCV 2024] Street Gaussians: Modeling Dynamic Urban Scenes with Gaussian Splatting",
        "kind": "code",
        "real": false,
@@ -2265,7 +2265,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "amusi/ECCV2026-Papers-with-Code",
-       "stars": 2287,
+       "stars": 2288,
        "desc": "ECCV 2026 论文和开源项目合集，同时欢迎各位大佬提交issue，分享ECCV 2026论文和开源项目",
        "kind": "list",
        "real": false,
@@ -2605,7 +2605,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "Alireza99Salehi/Crane",
-       "stars": 38,
+       "stars": 37,
        "desc": "[BMVC 2026] Context-Guided Prompt Learning and Attention Refinement for Zero-Shot Anomaly Detection",
        "kind": "code",
        "real": false,
@@ -2804,104 +2804,7 @@ window.RESOURCES_DATA = {
     },
     "2024": {
      "link": "https://bmvc2024.org/",
-     "items": [
-      {
-       "repo": "ChenhongyiYang/PlainMamba",
-       "stars": 86,
-       "desc": "[BMVC 2024] PlainMamba: Improving Non-hierarchical Mamba in Visual Recognition",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "xmindflow/MSA-2Net",
-       "stars": 70,
-       "desc": "[BMVC 2024] Official repository of the paper titled \"MSA^2 Net: Multi-scale Adaptive Attention-guided Network for Medical Image Segmentation\"",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "FelixCaae/AlignDETR",
-       "stars": 61,
-       "desc": "[BMVC 2024] Official implementation of Align-DETR",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "shreyesss/HDRSplat",
-       "stars": 49,
-       "desc": "Official Implementation of BMVC 2024 paper titled \"HDRSplat: Gaussian Splatting for High Dynamic Range 3D Scene Reconstruction from Raw Images\"",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "cvlab-stonybrook/scenes100",
-       "stars": 28,
-       "desc": "Official repo of Object Detection with Self-Supervised Scene Adaptation [CVPR 2023] and Efficiency-preserving Scene-adaptive Object Detection [BMVC 2024]",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "sadrasafa/StereoGS",
-       "stars": 25,
-       "desc": "Source code for BMVC 2024 paper \"Self-Evolving Depth-Supervised 3D Gaussian Splatting from Rendered Stereo Pairs\"",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "aimagelab/DiCO",
-       "stars": 20,
-       "desc": "[BMVC 2024 Oral ✨] Revisiting Image Captioning Training Paradigm via Direct CLIP-based Optimization",
-       "kind": "code",
-       "real": false,
-       "award": "Oral"
-      },
-      {
-       "repo": "pihalf/GeoFormer",
-       "stars": 19,
-       "desc": "BMVC 2024",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "oyt9306/ControlDreamer",
-       "stars": 17,
-       "desc": "[BMVC 2024] ControlDreamer enables high-quality 3D generation with creative geometry and styles via multi-view ControlNet.",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "Zeng555/EMV-YOLO",
-       "stars": 17,
-       "desc": "[BMVC 2024] \"Toward Highly Efficient Semantic-Guided Machine Vision for Low-Light Object Detection\", Xin Feng, Junxian Zeng, Siping Wang, Zhenwei He*",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "HashmatShadab/Robustness-of-Volumetric-Medical-Segmentation-Models",
-       "stars": 15,
-       "desc": "[BMVC 2024] On Evaluating Adversarial Robustness of Volumetric Medical Segmentation Models",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "fmp453/few-shot-erasing",
-       "stars": 14,
-       "desc": "[BMVC2024] Erasing Concepts from Text-to-Image Diffusion Models with Few-shot Unlearning",
-       "kind": "code",
-       "real": false,
-       "award": null
-      }
-     ]
+     "items": []
     }
    }
   },
@@ -2913,306 +2816,15 @@ window.RESOURCES_DATA = {
    "years": {
     "2026": {
      "link": "https://2026.aclweb.org/",
-     "items": [
-      {
-       "repo": "jd-opensource/OxyGent",
-       "stars": 2078,
-       "desc": "[ACL 2026] OxyGent: Making Multi-Agent Systems Modular, Observable, and Evolvable via Oxy Abstraction https://arxiv.org/abs/2604.25602",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "FSoft-AI4Code/CodeWiki",
-       "stars": 1913,
-       "desc": "[ACL 2026] Open-source framework for holistic, structured repository-level documentation across multilingual codebases",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "HKUDS/LightReasoner",
-       "stars": 616,
-       "desc": "[ACL 2026 Oral] \"LightReasoner: Can Small Language Models Teach Large Language Models Reasoning?\"",
-       "kind": "code",
-       "real": false,
-       "award": "Oral"
-      },
-      {
-       "repo": "EvolvingLMMs-Lab/multimodal-search-r1",
-       "stars": 492,
-       "desc": "[ACL-2026] MMSearch-R1 is an end-to-end RL framework that enables LMMs to perform on-demand, multi-turn search with real-world multimodal search tools.",
-       "kind": "code",
-       "real": true,
-       "award": null
-      },
-      {
-       "repo": "texttron/BrowseComp-Plus",
-       "stars": 404,
-       "desc": "BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent (ACL 2026 Main)",
-       "kind": "data",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "zhaoyang97/Paper-Notes-en",
-       "stars": 350,
-       "desc": "📚 30k+ structured paper notes across NeurIPS, ICML, ICLR, CVPR, ACL, EMNLP, ECCV & AAAI）",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "Tongyi-MAI/MobileWorld",
-       "stars": 309,
-       "desc": "Benchmarking Autonomous Mobile Agents in Agent-User Interactive and MCP-Augmented Environments (ACL 2026)",
-       "kind": "data",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "RUC-NLPIR/FinSight",
-       "stars": 281,
-       "desc": "[ACL 2026 Main, SAC Highlight] FinSight: Towards Real-World Financial Deep Research. 🎯One ticker, one click, one publication-ready report.",
-       "kind": "code",
-       "real": true,
-       "award": "Highlight"
-      },
-      {
-       "repo": "Ahren09/SARA",
-       "stars": 257,
-       "desc": "Official Implementation for the ACL 2026 paper \"SARA: Selective and Adaptive Retrieval-augmented Generation with Context Compression\"",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "PolyX-Research/Response-G1",
-       "stars": 239,
-       "desc": "[ACL 2026] Official Implementation of Response-G1: Explicit Scene Graph Modeling for Proactive Streaming Video Understanding",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "zhaoyang97/Paper-Notes",
-       "stars": 2525,
-       "desc": "📚 数千篇 AI、LLM、NLP、CV 顶会论文解读，每篇 5 分钟读懂核心思想。",
-       "kind": "list",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "DavidZWZ/Awesome-Deep-Research",
-       "stars": 880,
-       "desc": "[ACL 2026 KnowFM] Awesome Agentic Deep Research Resources",
-       "kind": "list",
-       "real": false,
-       "award": null
-      }
-     ]
+     "items": []
     },
     "2025": {
      "link": "https://2025.aclweb.org/",
-     "items": [
-      {
-       "repo": "bytedance/Dolphin",
-       "stars": 9065,
-       "desc": "The official repo for “Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting”, ACL, 2025.",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "TIGER-AI-Lab/TheoremExplainAgent",
-       "stars": 1529,
-       "desc": "Official Repo for \"TheoremExplainAgent: Towards Video-based Multimodal Explanations for LLM Theorem Understanding\" [ACL 2025 oral]",
-       "kind": "code",
-       "real": false,
-       "award": "Oral"
-      },
-      {
-       "repo": "WooooDyy/AgentGym",
-       "stars": 863,
-       "desc": "Code and implementations for the ACL 2025 paper \"AgentGym: Evolving Large Language Model-based Agents across Diverse Environments\" by Zhiheng Xi et al.",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "ImprintLab/Medical-Graph-RAG",
-       "stars": 848,
-       "desc": "A Graph RAG System for Evidenced-based Medical Information Retrieval  [ACL 2025]",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "gersteinlab/LocAgent",
-       "stars": 646,
-       "desc": "[ACL 2025] Graph-guided agentic framework for code localization https://arxiv.org/abs/2503.09089",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "ZongqianLi/ReasonGraph",
-       "stars": 520,
-       "desc": "[ACL 2025 Demo] Repository for the demo and paper: ReasonGraph: Visualisation of Reasoning Paths",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "OpenGVLab/EfficientQAT",
-       "stars": 360,
-       "desc": "[ACL 2025 Main] EfficientQAT: Efficient Quantization-Aware Training for Large Language Models",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "ulab-uiuc/MARBLE",
-       "stars": 324,
-       "desc": "(ACL 2025 Main) Code for  MultiAgentBench : Evaluating the Collaboration and Competition of LLM agents https://www.arxiv.org/pdf/2503.01935",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "mbzuai-oryx/LlamaV-o1",
-       "stars": 307,
-       "desc": "[ACL 2025 🔥] Rethinking Step-by-step Visual  Reasoning in LLMs",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "jishengpeng/ControlSpeech",
-       "stars": 278,
-       "desc": "[ACL 2025 Main] ControlSpeech: Towards Simultaneous Zero-shot Speaker Cloning and Zero-shot Language Style Control With Decoupled Codec",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "OS-Agent-Survey/OS-Agent-Survey",
-       "stars": 491,
-       "desc": "This is the repo for the paper \"OS Agents: A Survey on MLLM-based Agents for Computer, Phone and Browser Use\" (ACL 2025 Oral).",
-       "kind": "list",
-       "real": false,
-       "award": "Oral"
-      },
-      {
-       "repo": "InternScience/SurveyForge",
-       "stars": 334,
-       "desc": "(ACL-2025 main conference) SurveyForge: On the Outline Heuristics, Memory-Driven Generation, and Multi-dimensional Evaluation for Automated Survey Writing",
-       "kind": "list",
-       "real": false,
-       "award": null
-      }
-     ]
+     "items": []
     },
     "2024": {
      "link": "https://2024.aclweb.org/",
-     "items": [
-      {
-       "repo": "hiyouga/LlamaFactory",
-       "stars": 76548,
-       "desc": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "zjunlp/EasyEdit",
-       "stars": 2950,
-       "desc": "[ACL 2024] An Easy-to-use Knowledge Editing Framework for LLMs.",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "mbzuai-oryx/Video-ChatGPT",
-       "stars": 1518,
-       "desc": "[ACL 2024 🔥] Video-ChatGPT is a video conversation model capable of generating meaningful conversation about videos. It combines the capabilities of LLMs with a pretrained visual encoder adapted for spatiotemporal video representation. We a",
-       "kind": "data",
-       "real": false,
-       "award": "Oral"
-      },
-      {
-       "repo": "ddlBoJack/emotion2vec",
-       "stars": 1222,
-       "desc": "[ACL 2024] Official PyTorch code for extracting features and training downstream models with emotion2vec: Self-Supervised Pre-Training for Speech Emotion Representation",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "mbzuai-oryx/XrayGPT",
-       "stars": 531,
-       "desc": "[BIONLP@ACL 2024] XrayGPT: Chest Radiographs Summarization using Medical Vision-Language Models.",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "SapienzaNLP/relik",
-       "stars": 520,
-       "desc": "Retrieve, Read and LinK: Fast and Accurate Entity Linking and Relation Extraction on an Academic Budget (ACL 2024)",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "TencentARC/LLaMA-Pro",
-       "stars": 518,
-       "desc": "[ACL 2024] Progressive LLaMA with Block Expansion.",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "THUDM/AlignBench",
-       "stars": 431,
-       "desc": "大模型多维度中文对齐评测基准 (ACL 2024)",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "hemingkx/Spec-Bench",
-       "stars": 415,
-       "desc": "Spec-Bench: A Comprehensive Benchmark and Unified Evaluation Platform for Speculative Decoding (ACL 2024 Findings)",
-       "kind": "data",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "zjunlp/EasyInstruct",
-       "stars": 406,
-       "desc": "[ACL 2024] An Easy-to-use Instruction Processing Framework for LLMs.",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "facebookresearch/LayerSkip",
-       "stars": 384,
-       "desc": "Code for \"LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding\", ACL 2024",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "zchuz/CoT-Reasoning-Survey",
-       "stars": 503,
-       "desc": "[ACL 2024] A Survey of Chain of Thought Reasoning: Advances, Frontiers and Future",
-       "kind": "list",
-       "real": false,
-       "award": null
-      }
-     ]
+     "items": []
     }
    }
   },
@@ -3224,306 +2836,15 @@ window.RESOURCES_DATA = {
    "years": {
     "2026": {
      "link": "https://2026.emnlp.org/",
-     "items": [
-      {
-       "repo": "ModalityDance/PalmClaw",
-       "stars": 1189,
-       "desc": "[EMNLP 2026 Demo] \"PalmClaw: A Native On-Device Agent Framework for Mobile Phones\"",
-       "kind": "code",
-       "real": true,
-       "award": null
-      },
-      {
-       "repo": "Purewhiter/mobilegym",
-       "stars": 884,
-       "desc": "[EMNLP 2026] MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research · 浏览器里运行的安卓模拟器 · Browser-hosted Android Simulator · Verifiable Evaluation · Scalable Online RL Training",
-       "kind": "data",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "hello-diana/MASCOT",
-       "stars": 805,
-       "desc": "EMNLP 2026 Main Conference Paper: MASCOT: Towards Multi-Agent Socio-Collaborative Companion Systems (https://aclanthology.org/2026.emnlp-main.878/))",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "Osilly/Vision-DeepResearch",
-       "stars": 692,
-       "desc": "[ICML 2026 & EMNLP 2026] Multimodal deep-research MLLM and benchmark. The first long-horizon multimodal deep-research MLLM, extending the number of reasoning turns to dozens and the number of search-engine interactions to hundreds.",
-       "kind": "data",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "google-deepmind/detectorscope",
-       "stars": 506,
-       "desc": "Build AI text detectors whose decisions are mechanistically grounded and human-auditable (EMNLP 2026)",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "ZJU-REAL/SkillZero",
-       "stars": 392,
-       "desc": "[EMNLP 2026] Official code for \"SKILL0: In-Context Agentic Reinforcement Learning for Skill Internalization\"",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "ZJU-REAL/EasySteer",
-       "stars": 320,
-       "desc": "[EMNLP 2026] A Unified Framework for High-Performance and Extensible LLM Steering",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "open-compass/AgentCompass",
-       "stars": 214,
-       "desc": "[EMNLP 2026] AgentCompass is an extensible open-source evaluation infrastructure for systematically assessing LLM/VLM agent capabilities.",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "Sherlockwz/T-Mem",
-       "stars": 200,
-       "desc": "T-Mem: Memory That Anticipates, Not Archives — accepted to EMNLP 2026 Main Conference. Trigger-augmented graph memory for long-term conversational QA.",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "weavebench/WeaveBench",
-       "stars": 178,
-       "desc": "[EMNLP 2026] WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces",
-       "kind": "data",
-       "real": true,
-       "award": null
-      },
-      {
-       "repo": "MessiX77/Awesome-Efficient-dLLMs",
-       "stars": 157,
-       "desc": "[EMNLP 2026] 📚 A curated list of Awesome Efficient dLLMs Papers with Codes",
-       "kind": "list",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "MM-Speech/DuplexSurvey",
-       "stars": 126,
-       "desc": "[EMNLP 2026 Main] Speaking While Listening: a survey and empirical audit of full-duplex spoken dialogue systems — L0–L3 architectural hierarchy, T×I×R interaction ontology, and a five-state decision machine, with a curated list of models, d",
-       "kind": "list",
-       "real": false,
-       "award": null
-      }
-     ]
+     "items": []
     },
     "2025": {
      "link": "https://2025.emnlp.org/",
-     "items": [
-      {
-       "repo": "PDFMathTranslate/PDFMathTranslate",
-       "stars": 39012,
-       "desc": "[EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "BAI-LAB/MemoryOS",
-       "stars": 1636,
-       "desc": "[EMNLP 2025 Oral] MemoryOS is designed to provide a memory operating system for personalized AI agents.",
-       "kind": "code",
-       "real": false,
-       "award": "Oral"
-      },
-      {
-       "repo": "RUC-NLPIR/Search-o1",
-       "stars": 1255,
-       "desc": "🔍 Search-o1: Agentic Search-Enhanced Large Reasoning Models [EMNLP 2025]",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "Alibaba-NLP/ViDoRAG",
-       "stars": 670,
-       "desc": "[EMNLP 2025] ViDoRAG: Visual Document Retrieval-Augmented Generation via Dynamic Iterative Reasoning Agents",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "AaronGIG/pdf2zh-desktop",
-       "stars": 543,
-       "desc": "📖 开箱即用的 PDF 学术翻译神器 | Win + Mac 双平台 | 公式排版完美保留 · Zotero 深度联动 · 35 种语言 · 20+ AI 翻译引擎 · 表格/OCR/术语库 · 批量翻译 | 基于 PDFMathTranslate (EMNLP 2025)",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "zjunlp/OmniThink",
-       "stars": 481,
-       "desc": "[EMNLP 2025]  OmniThink: Expanding Knowledge Boundaries in Machine Writing through Thinking",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "hemingkx/TokenSkip",
-       "stars": 231,
-       "desc": "[EMNLP 2025] TokenSkip: Controllable Chain-of-Thought Compression in LLMs",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "AaronZ345/VersBand",
-       "stars": 226,
-       "desc": "PyTorch Implementation of VersBand(EMNLP 2025): Versatile Framework for Song Generation with Prompt-based Control",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "zjunlp/LightThinker",
-       "stars": 168,
-       "desc": "[EMNLP 2025] LightThinker: Thinking Step-by-Step Compression",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "HKUDS/EasyRec",
-       "stars": 151,
-       "desc": "[EMNLP'2025] \"EasyRec: Simple yet Effective Language Model for Recommendation\"",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "WHB139426/Grounded-Video-LLM",
-       "stars": 150,
-       "desc": "[EMNLP 2025 Findings] Grounded-VideoLLM: Sharpening Fine-grained Temporal Grounding in Video Large Language Models",
-       "kind": "code",
-       "real": false,
-       "award": "Oral"
-      },
-      {
-       "repo": "DavidZWZ/Awesome-RAG-Reasoning",
-       "stars": 462,
-       "desc": "[EMNLP 2025] Awesome RAG Reasoning Resources",
-       "kind": "list",
-       "real": false,
-       "award": null
-      }
-     ]
+     "items": []
     },
     "2024": {
      "link": "https://2024.emnlp.org",
-     "items": [
-      {
-       "repo": "stanford-oval/storm",
-       "stars": 32051,
-       "desc": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "PKU-YuanGroup/Video-LLaVA",
-       "stars": 3507,
-       "desc": "【EMNLP 2024🔥】Video-LLaVA: Learning United Visual Representation by Alignment Before Projection",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "om-ai-lab/OmAgent",
-       "stars": 2671,
-       "desc": "[EMNLP-2024] Build multimodal language agents for fast prototype and production",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "facebookresearch/MetaCLIP",
-       "stars": 1857,
-       "desc": "NeurIPS 2025 Spotlight; ICLR2024 Spotlight; CVPR 2024; EMNLP 2024",
-       "kind": "code",
-       "real": false,
-       "award": "Spotlight"
-      },
-      {
-       "repo": "THU-BPM/MarkLLM",
-       "stars": 1100,
-       "desc": "[EMNLP 2024 Demo] MarkLLM: An Open-Source Toolkit for LLM Watermarking",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "pjlab-sys4nlp/llama-moe",
-       "stars": 1004,
-       "desc": "⛷️ LLaMA-MoE: Building Mixture-of-Experts from LLaMA with Continual Pre-training (EMNLP 2024)",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "ModelTC/LightCompress",
-       "stars": 757,
-       "desc": "[EMNLP 2024 & AAAI 2026] A powerful toolkit for compressing large models including LLMs, VLMs, and video generative models.",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "Ahren09/AgentReview",
-       "stars": 717,
-       "desc": "Official Implementation for EMNLP 2024 (Main Track, Oral) \"AgentReview: Exploring Academic Peer Review with LLM Agent.\"",
-       "kind": "code",
-       "real": false,
-       "award": "Oral"
-      },
-      {
-       "repo": "qiuhuachuan/smile",
-       "stars": 538,
-       "desc": "[EMNLP 2024] 中文领域心理健康对话大模型MeChat",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "SqueezeAILab/TinyAgent",
-       "stars": 506,
-       "desc": "[EMNLP 2024 Demo] TinyAgent: Function Calling at the Edge!",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "AaronZ345/TCSinger",
-       "stars": 389,
-       "desc": "PyTorch Implementation of TCSinger(EMNLP 2024): Zero-Shot Singing Voice Synthesis with Style Transfer and Multi-Level Style Control",
-       "kind": "code",
-       "real": false,
-       "award": null
-      },
-      {
-       "repo": "pillowsofwind/Knowledge-Conflicts-Survey",
-       "stars": 163,
-       "desc": "[EMNLP 2024] The official GitHub repo for the survey paper \"Knowledge Conflicts for LLMs: A Survey\"",
-       "kind": "list",
-       "real": false,
-       "award": null
-      }
-     ]
+     "items": []
     }
    }
   },
@@ -3711,7 +3032,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "DAMO-NLP-SG/LLM-Sentiment",
-       "stars": 116,
+       "stars": 117,
        "desc": "[NAACL 2024] Data and code for our paper \"Sentiment Analysis in the Era of Large Language Models: A Reality Check\"",
        "kind": "code",
        "real": false,
@@ -3958,7 +3279,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "YanjieZe/GMR",
-       "stars": 2872,
+       "stars": 2873,
        "desc": "[ICRA 2026] GMR: General Motion Retargeting. Retarget human motions into diverse humanoid robots in real time on CPU. Retargeter for TWIST.",
        "kind": "code",
        "real": false,
@@ -3966,7 +3287,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "drprojects/superpoint_transformer",
-       "stars": 1079,
+       "stars": 1080,
        "desc": "Official PyTorch implementation of Superpoint Transformer [ICCV'23], SuperCluster [3DV'24 Oral], and EZ-SP [ICRA'26]",
        "kind": "code",
        "real": false,
@@ -3974,7 +3295,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Sage-PhysicalAI/NavDP",
-       "stars": 859,
+       "stars": 863,
        "desc": "[ICRA 2026] NavDP: Learning Sim-to-Real Navigation Diffusion Policy with Privileged Information Guidance",
        "kind": "code",
        "real": true,
@@ -4067,7 +3388,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Yixin-F/better_fastlio2",
-       "stars": 773,
+       "stars": 775,
        "desc": "Postgraduate Thesis: fast_lio_sam + dynamic removal (T-GRS 2024) + multi-session mapping (ICRA 2022 Kim) + object-level update + online relocalization (ICRA 2025) + real-world application (MD-LVIO)",
        "kind": "code",
        "real": true,
@@ -4075,7 +3396,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "APRIL-ZJU/Gaussian-LIC",
-       "stars": 716,
+       "stars": 718,
        "desc": "[ICRA 2025 & IJRR 2026] Gaussian-LIC2: LiDAR-Inertial-Camera Gaussian Splatting SLAM (in Real Time)",
        "kind": "code",
        "real": false,
@@ -4160,7 +3481,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "chengxuxin/extreme-parkour",
-       "stars": 1209,
+       "stars": 1208,
        "desc": "[ICRA 2024]: Train your parkour robot in less than 20 hours.",
        "kind": "code",
        "real": false,
@@ -4208,7 +3529,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "jchengai/planTF",
-       "stars": 381,
+       "stars": 382,
        "desc": "[ICRA'2024] Rethinking Imitation-based Planner for Autonomous Driving",
        "kind": "code",
        "real": false,
@@ -4232,7 +3553,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "ntu-aris/MMAUD",
-       "stars": 299,
+       "stars": 300,
        "desc": "[ICRA-2024] MMAUD: A comprehensive multi-modal anti-UAV dataset for modern miniature drone threats",
        "kind": "data",
        "real": false,
@@ -4285,7 +3606,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "NtagkasAlex/phase_guided_terrain_traversal",
-       "stars": 96,
+       "stars": 97,
        "desc": "[IROS 2026] PGTT: Phase-Guided Terrain Traversal for Perceptive Legged Locomotion",
        "kind": "code",
        "real": false,
@@ -4386,7 +3707,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "hku-mars/GS-SDF",
-       "stars": 552,
+       "stars": 556,
        "desc": "[IROS 2025] LiDAR-Augmented Gaussian Splatting and Neural SDF for Geometrically Consistent Rendering and Reconstruction",
        "kind": "code",
        "real": false,
@@ -4394,7 +3715,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "umfieldrobotics/OceanSim",
-       "stars": 520,
+       "stars": 521,
        "desc": "[IROS 2025] OceanSim: A GPU-Accelerated Underwater Robot Perception Simulation Framework",
        "kind": "code",
        "real": false,
@@ -4402,7 +3723,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "ZikangYuan/dynamic_lio",
-       "stars": 293,
+       "stars": 294,
        "desc": "[IROS 2025] A LiDAR-inertial odometry for dynamic environments",
        "kind": "code",
        "real": false,
@@ -4580,7 +3901,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "Robbyant/lingbot-va",
-       "stars": 2014,
+       "stars": 2015,
        "desc": "[RSS 2026] Causal video-action world model for generalist robot control",
        "kind": "code",
        "real": false,
@@ -4588,7 +3909,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "OpenDriveLab/RISE",
-       "stars": 397,
+       "stars": 398,
        "desc": "[RSS 2026] Code for RISE: Self-Improving Robot Policy with Compositional World Model",
        "kind": "code",
        "real": false,
@@ -4596,7 +3917,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "ethz-asl/BIEVR-LIO",
-       "stars": 381,
+       "stars": 382,
        "desc": "🦫 BIEVR-LIO: Robust LiDAR-Inertial Odometry through Bump-Image-Enhanced Voxel Maps (RSS 2026)",
        "kind": "code",
        "real": false,
@@ -4604,7 +3925,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "wty-yy/go2_rl_lab",
-       "stars": 361,
+       "stars": 362,
        "desc": "[RSS 2026] Toward Reliable Sim-to-Real Predictability for MoE-based Robust Quadrupedal Locomotion. Official implementation of RSS 2026.",
        "kind": "code",
        "real": true,
@@ -4612,7 +3933,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "amazon-far/php_parkour",
-       "stars": 334,
+       "stars": 336,
        "desc": "[RSS 2026] Perceptive Humanoid Parkour: Chaining Dynamic Human Skills via Motion Matching",
        "kind": "code",
        "real": false,
@@ -4697,7 +4018,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "SpatialVLA/SpatialVLA",
-       "stars": 736,
+       "stars": 737,
        "desc": "🔥 SpatialVLA: a spatial-enhanced vision-language-action model that is trained on 1.1 Million real robot episodes. Accepted at RSS 2025.",
        "kind": "code",
        "real": true,
@@ -4729,7 +4050,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "xiaoxiaoxh/reactive_diffusion_policy",
-       "stars": 401,
+       "stars": 402,
        "desc": "[RSS 2025] Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation",
        "kind": "code",
        "real": false,
@@ -4782,7 +4103,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "YanjieZe/3D-Diffusion-Policy",
-       "stars": 1479,
+       "stars": 1480,
        "desc": "[RSS 2024] 3D Diffusion Policy: Generalizable Visuomotor Policy Learning via Simple 3D Representations",
        "kind": "code",
        "real": false,
@@ -4822,7 +4143,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "j96w/DexCap",
-       "stars": 428,
+       "stars": 429,
        "desc": "[RSS 2024] \"DexCap: Scalable and Portable Mocap Data Collection System for Dexterous Manipulation\" code repository",
        "kind": "code",
        "real": false,
@@ -4899,7 +4220,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "malik-group/do-as-i-do",
-       "stars": 466,
+       "stars": 467,
        "desc": "Official Codebase for \"Do as I Do: Dexterous Manipulation Data from Everyday Human Videos\" (CoRL 2026)",
        "kind": "code",
        "real": false,
@@ -4947,7 +4268,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "amazon-far/RPL",
-       "stars": 134,
+       "stars": 135,
        "desc": "[CoRL 2026] RPL: Learning Robust Humanoid Perceptive Locomotion on Challenging Terrains",
        "kind": "code",
        "real": false,
@@ -4979,7 +4300,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "wyhuai/HumanX",
-       "stars": 86,
+       "stars": 87,
        "desc": "[CoRL 2026] HumanX: Toward Agile and Generalizable Humanoid Interaction Skills from Human Videos",
        "kind": "code",
        "real": false,
@@ -5080,7 +4401,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "ZZongzheng0918/TA-VLA",
-       "stars": 128,
+       "stars": 129,
        "desc": "[CoRL 2025] TA-VLA: Elucidating the Design Space of Torque-aware Vision-Language-Action Models",
        "kind": "code",
        "real": false,
@@ -5093,7 +4414,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "OpenTeleVision/TeleVision",
-       "stars": 1327,
+       "stars": 1335,
        "desc": "[CoRL 2024] Open-TeleVision: Teleoperation with Immersive Active Visual Feedback",
        "kind": "code",
        "real": false,
@@ -5157,7 +4478,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "lucidsim/lucidsim",
-       "stars": 162,
+       "stars": 161,
        "desc": "Official Repo for the paper \"Learning Visual Parkour from Generated Images\" (CoRL 2024).",
        "kind": "code",
        "real": false,
@@ -5202,7 +4523,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "antgroup/echomimic_v3",
-       "stars": 1159,
+       "stars": 1161,
        "desc": "[AAAI 2026] EchoMimicV3: 1.3B Parameters are All You Need for Unified Multi-Modal and Multi-Task Human Animation",
        "kind": "code",
        "real": false,
@@ -5210,7 +4531,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "DriveVLA/OpenDriveVLA",
-       "stars": 843,
+       "stars": 845,
        "desc": "[AAAI 2026] OpenDriveVLA: Towards End-to-end Autonomous Driving with Large Vision Language Action Model",
        "kind": "code",
        "real": false,
@@ -5303,7 +4624,7 @@ window.RESOURCES_DATA = {
      "items": [
       {
        "repo": "modelscope/ms-swift",
-       "stars": 16307,
+       "stars": 16316,
        "desc": "Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 300+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, GLM5.3, Gemma4, Llava, Phi4, ...) (AAAI 2025).",
        "kind": "code",
        "real": false,
@@ -5319,7 +4640,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "antgroup/echomimic",
-       "stars": 4345,
+       "stars": 4347,
        "desc": "[AAAI 2025] EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning",
        "kind": "code",
        "real": false,
@@ -5375,7 +4696,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "xinghaochen/TinySAM",
-       "stars": 563,
+       "stars": 564,
        "desc": "[AAAI 2025] Official PyTorch implementation of \"TinySAM: Pushing the Envelope for Efficient Segment Anything Model\"",
        "kind": "code",
        "real": false,
@@ -5468,7 +4789,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "GengzeZhou/NavGPT",
-       "stars": 361,
+       "stars": 360,
        "desc": "[AAAI 2024] Official implementation of NavGPT: Explicit Reasoning in Vision-and-Language Navigation with Large Language Models",
        "kind": "code",
        "real": false,
@@ -5492,7 +4813,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "Unispac/Visual-Adversarial-Examples-Jailbreak-Large-Language-Models",
-       "stars": 290,
+       "stars": 291,
        "desc": "Repository for the Paper (AAAI 2024, Oral) --- Visual Adversarial Examples Jailbreak Large Language Models",
        "kind": "code",
        "real": false,
@@ -6183,7 +5504,7 @@ window.RESOURCES_DATA = {
       },
       {
        "repo": "QianboZang/KG-HTC",
-       "stars": 20,
+       "stars": 21,
        "desc": "ECAI 2025",
        "kind": "code",
        "real": false,
@@ -6204,6 +5525,14 @@ window.RESOURCES_DATA = {
        "kind": "code",
        "real": false,
        "award": null
+      },
+      {
+       "repo": "david188888/DialogGraph-LLM",
+       "stars": 13,
+       "desc": "[ECAI 2025 Oral] Multi-relational graph-informed LLM with semi-supervised learning for audio dialogue intent recognition",
+       "kind": "code",
+       "real": false,
+       "award": "Oral"
       },
       {
        "repo": "Resurgamm/AGP",
