@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-15T02:04:02Z",
+ "generated": "2026-12-16T02:27:05Z",
  "conferences": [
   {
    "key": "nips",
@@ -3680,7 +3680,25 @@ window.CONF_DATA = {
      ]
     }
    ],
-   "estimate": null,
+   "estimate": {
+    "year": 2028,
+    "from_year": 2027,
+    "deadlines": [
+     {
+      "label": "Abstract",
+      "note": "",
+      "utc": "2027-12-08T11:59:59Z",
+      "local": "~Dec 08, 2027 (projected)"
+     },
+     {
+      "label": "Paper",
+      "note": "",
+      "utc": "2027-12-15T11:59:59Z",
+      "local": "~Dec 15, 2027 (projected)"
+     }
+    ],
+    "link": null
+   },
    "rates": [
     {
      "year": 2022,
@@ -3720,20 +3738,6 @@ window.CONF_DATA = {
    ],
    "cycle": 1,
    "planning": [
-    {
-     "year": 2027,
-     "projected": false,
-     "link": "https://icaps27.icaps-conference.org/",
-     "date": "June 30 - July 2, 2027",
-     "deadlines": [
-      {
-       "label": "Paper",
-       "note": "",
-       "utc": "2026-12-15T11:59:59Z",
-       "local": "2026-12-14 23:59 UTC-12"
-      }
-     ]
-    },
     {
      "year": 2028,
      "projected": true,
