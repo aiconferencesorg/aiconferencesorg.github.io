@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
- "generated": "2026-12-21T15:42:18Z",
+ "generated": "2026-12-22T14:17:18Z",
  "boards": [
   {
    "name": "Anthropic",
@@ -51,11 +51,11 @@ window.JOBS_DATA = {
   },
   {
    "name": "Toyota Research Institute",
-   "count": 45
+   "count": 46
   },
   {
    "name": "Zipline",
-   "count": 21
+   "count": 20
   },
   {
    "name": "Skyryse",
@@ -71,11 +71,11 @@ window.JOBS_DATA = {
   },
   {
    "name": "Agility Robotics",
-   "count": 15
+   "count": 14
   },
   {
    "name": "Apptronik",
-   "count": 23
+   "count": 24
   },
   {
    "name": "1X",
@@ -83,7 +83,7 @@ window.JOBS_DATA = {
   },
   {
    "name": "Wayve",
-   "count": 55
+   "count": 54
   },
   {
    "name": "Neuralink",
@@ -173,6 +173,46 @@ window.JOBS_DATA = {
  ],
  "academic_feed_count": 46,
  "jobs": [
+  {
+   "title": "Enforcement Lead, Agentic Alignment and Frontier Technical Harms",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
+   "posted": "2026-12-22",
+   "org": "Anthropic",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Applied AI Architect, Healthcare & Life Sciences",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008",
+   "posted": "2026-12-21",
+   "org": "Anthropic",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Applied AI Architect, Public Sector (National Laboratories)",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
+   "posted": "2026-12-21",
+   "org": "Anthropic",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Manager of Applied AI Architecture, FSI",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468890008",
+   "posted": "2026-12-21",
+   "org": "Anthropic",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
   {
    "title": "Associate Applied AI, Rotational Program",
    "location": "San Francisco, CA",
@@ -367,6 +407,16 @@ window.JOBS_DATA = {
    "title": "Administrative Business Partner, Reinforcement Learning",
    "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503243008",
+   "posted": "2026-12-04",
+   "org": "Anthropic",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Applied AI Architect, Industries",
+   "location": "London, UK",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
    "posted": "2026-12-04",
    "org": "Anthropic",
    "sector": "industry",
@@ -694,7 +744,7 @@ window.JOBS_DATA = {
    "source": "greenhouse"
   },
   {
-   "title": "Applied AI Architect, Public Sector (Federal Civilan)",
+   "title": "Applied AI Architect, Public Sector (Federal Civilian)",
    "location": "New York City, NY; San Francisco, CA; Washington, DC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5455627008",
    "posted": "2026-10-22",
@@ -715,62 +765,12 @@ window.JOBS_DATA = {
   },
   {
    "title": "Regional Research Economist, Economic Research",
-   "location": "Seoul, South Korea",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008",
-   "posted": "2026-10-22",
-   "org": "Anthropic",
-   "sector": "industry",
-   "type": "Research",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Regional Research Economist, Economic Research",
-   "location": "Sydney, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
-   "posted": "2026-10-22",
-   "org": "Anthropic",
-   "sector": "industry",
-   "type": "Research",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Regional Research Economist, Economic Research",
    "location": "Tokyo, Japan",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
    "posted": "2026-10-22",
    "org": "Anthropic",
    "sector": "industry",
    "type": "Research",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Regional Research Economist, Economic Research",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008",
-   "posted": "2026-10-22",
-   "org": "Anthropic",
-   "sector": "industry",
-   "type": "Research",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Security Engineer / Research Engineer, RL Security",
-   "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458420008",
-   "posted": "2026-10-20",
-   "org": "Anthropic",
-   "sector": "industry",
-   "type": "Research",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Head of Southern Europe & MEA, Applied AI",
-   "location": "Paris, France",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456581008",
-   "posted": "2026-10-19",
-   "org": "Anthropic",
-   "sector": "industry",
-   "type": "Engineering",
    "source": "greenhouse"
   },
   {
@@ -874,6 +874,16 @@ window.JOBS_DATA = {
    "source": "greenhouse"
   },
   {
+   "title": "Manager, Demand & Supply Planning",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5333970007?gh_jid=5333970007",
+   "posted": "2026-12-21",
+   "org": "Anduril",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
    "title": "Mission Software Engineer, Robotics",
    "location": "Costa Mesa, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007",
@@ -925,8 +935,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Head of TA Planning & Strategy, Delivery",
-   "location": "Seattle, Washington, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329349007?gh_jid=5329349007",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5328243007?gh_jid=5328243007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -945,8 +955,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Head of TA Planning & Strategy, Delivery",
-   "location": "Boston, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5328243007?gh_jid=5328243007",
+   "location": "Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329340007?gh_jid=5329340007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -955,8 +965,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Head of TA Planning & Strategy, Delivery",
-   "location": "Washington, District of Columbia, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329340007?gh_jid=5329340007",
+   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329349007?gh_jid=5329349007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -975,8 +985,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Senior Product Designer, Mission Autonomy",
-   "location": "Boston, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
+   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -985,8 +995,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Senior Product Designer, Mission Autonomy",
-   "location": "Seattle, Washington, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -1145,8 +1155,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Software Engineer, Robotics Tracking and Fusion",
-   "location": "Washington, District of Columbia, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007",
+   "location": "Waltham, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007",
    "posted": "2026-12-10",
    "org": "Anduril",
    "sector": "industry",
@@ -1155,8 +1165,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Software Engineer, Robotics Tracking and Fusion",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007",
+   "location": "Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007",
    "posted": "2026-12-10",
    "org": "Anduril",
    "sector": "industry",
@@ -1195,8 +1205,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Machine Learning Tracking Engineer",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
+   "location": "Broomfield, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
    "posted": "2026-12-09",
    "org": "Anduril",
    "sector": "industry",
@@ -1205,8 +1215,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Machine Learning Tracking Engineer",
-   "location": "Broomfield, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
+   "location": "Waltham, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
    "posted": "2026-12-09",
    "org": "Anduril",
    "sector": "industry",
@@ -1255,16 +1265,6 @@ window.JOBS_DATA = {
   },
   {
    "title": "Machine Learning Research Scientist, Battlespace Awareness",
-   "location": "Broomfield, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
-   "posted": "2026-12-07",
-   "org": "Anduril",
-   "sector": "industry",
-   "type": "Research",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Machine Learning Research Scientist, Battlespace Awareness",
    "location": "Waltham, Massachusetts, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
    "posted": "2026-12-07",
@@ -1274,9 +1274,9 @@ window.JOBS_DATA = {
    "source": "greenhouse"
   },
   {
-   "title": "Senior Machine Learning Research Scientist, Battlespace Awareness",
+   "title": "Machine Learning Research Scientist, Battlespace Awareness",
    "location": "Broomfield, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318757007?gh_jid=5318757007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
    "posted": "2026-12-07",
    "org": "Anduril",
    "sector": "industry",
@@ -1287,6 +1287,16 @@ window.JOBS_DATA = {
    "title": "Senior Machine Learning Research Scientist, Battlespace Awareness",
    "location": "Waltham, Massachusetts, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318758007?gh_jid=5318758007",
+   "posted": "2026-12-07",
+   "org": "Anduril",
+   "sector": "industry",
+   "type": "Research",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Senior Machine Learning Research Scientist, Battlespace Awareness",
+   "location": "Broomfield, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318757007?gh_jid=5318757007",
    "posted": "2026-12-07",
    "org": "Anduril",
    "sector": "industry",
@@ -1447,16 +1457,6 @@ window.JOBS_DATA = {
    "title": "Mission Planning Engineer",
    "location": "Costa Mesa, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5044303007?gh_jid=5044303007",
-   "posted": "2026-11-20",
-   "org": "Anduril",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Senior Mission Planning Engineer",
-   "location": "Costa Mesa, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303810007?gh_jid=5303810007",
    "posted": "2026-11-20",
    "org": "Anduril",
    "sector": "industry",
@@ -1801,6 +1801,16 @@ window.JOBS_DATA = {
    "org": "Skydio",
    "sector": "industry",
    "type": "Engineering",
+   "source": "ashby"
+  },
+  {
+   "title": "Data Scientist, Identity",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996",
+   "posted": "2026-12-22",
+   "org": "OpenAI",
+   "sector": "industry",
+   "type": "Research",
    "source": "ashby"
   },
   {
@@ -2388,16 +2398,6 @@ window.JOBS_DATA = {
    "location": "Paris, France \u00b7 Remote",
    "url": "https://jobs.ashbyhq.com/openai/f9818cd7-66b3-4d68-a354-868ea1ce976e",
    "posted": "2026-11-25",
-   "org": "OpenAI",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "ashby"
-  },
-  {
-   "title": "Cyber AI Partner Director",
-   "location": "New York City \u00b7 Remote",
-   "url": "https://jobs.ashbyhq.com/openai/b6736e0a-db0b-428f-ad14-448353a92243",
-   "posted": "2026-11-24",
    "org": "OpenAI",
    "sector": "industry",
    "type": "Engineering",
@@ -3654,6 +3654,16 @@ window.JOBS_DATA = {
    "source": "lever"
   },
   {
+   "title": "Research Scientist, Agentic Robot Learning",
+   "location": "Cambridge, MA",
+   "url": "https://jobs.lever.co/tri/40cd2e02-1c1b-4f58-8504-7e167a550b85",
+   "posted": "2026-12-21",
+   "org": "Toyota Research Institute",
+   "sector": "industry",
+   "type": "Research",
+   "source": "lever"
+  },
+  {
    "title": "Robotics Intern, Interactive Robot Policy Learning",
    "location": "Cambridge, MA",
    "url": "https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab",
@@ -4174,16 +4184,6 @@ window.JOBS_DATA = {
    "source": "greenhouse"
   },
   {
-   "title": "Senior Data Scientist",
-   "location": "South San Francisco, California, USA",
-   "url": "https://www.zipline.com/open-roles/7931600003?gh_jid=7931600003",
-   "posted": "2026-08-21",
-   "org": "Zipline",
-   "sector": "industry",
-   "type": "Research",
-   "source": "greenhouse"
-  },
-  {
    "title": "Autonomy Zip Perception SWE",
    "location": "Ann Arbor, Michigan, USA; South San Francisco, California, USA",
    "url": "https://www.zipline.com/open-roles/7918303003?gh_jid=7918303003",
@@ -4684,21 +4684,21 @@ window.JOBS_DATA = {
    "source": "greenhouse"
   },
   {
-   "title": "Senior Staff Data Scientist, Robotics",
-   "location": "Remote",
-   "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6127729004",
-   "posted": "2026-07-29",
-   "org": "Agility Robotics",
-   "sector": "industry",
-   "type": "Research",
-   "source": "greenhouse"
-  },
-  {
    "title": "Senior AI Software Engineer, Reinforcement Learning",
    "location": "Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA)",
    "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6127693004",
    "posted": "2026-07-28",
    "org": "Agility Robotics",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Mechanical Engineer - Robot Hand Structures",
+   "location": "Austin, TX",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6303179004?gh_jid=6303179004",
+   "posted": "2026-12-21",
+   "org": "Apptronik",
    "sector": "industry",
    "type": "Engineering",
    "source": "greenhouse"
@@ -5624,16 +5624,6 @@ window.JOBS_DATA = {
    "source": "ashby"
   },
   {
-   "title": "Senior Machine Learning Engineer, Vision Models",
-   "location": "Sunnyvale, California USA \u00b7 Remote",
-   "url": "https://jobs.ashbyhq.com/wayve/5713855b-d198-462e-b0d5-e851912e80e5",
-   "posted": "2026-10-02",
-   "org": "Wayve",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "ashby"
-  },
-  {
    "title": "Senior Machine Learning Engineer, AV Core",
    "location": "London, United Kingdom \u00b7 Remote",
    "url": "https://jobs.ashbyhq.com/wayve/c65879b5-065c-4c29-87ae-3b74f4be2f98",
@@ -5905,26 +5895,6 @@ window.JOBS_DATA = {
   },
   {
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
-   "posted": "2026-10-15",
-   "org": "Databricks",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - France",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
-   "posted": "2026-10-15",
-   "org": "Databricks",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "location": "Amsterdam, Netherlands",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
    "posted": "2026-10-15",
@@ -5935,8 +5905,28 @@ window.JOBS_DATA = {
   },
   {
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "posted": "2026-10-15",
+   "org": "Databricks",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "location": "Remote - Sweden",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+   "posted": "2026-10-15",
+   "org": "Databricks",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "location": "Remote - France",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
    "posted": "2026-10-15",
    "org": "Databricks",
    "sector": "industry",
@@ -6224,6 +6214,36 @@ window.JOBS_DATA = {
    "source": "greenhouse"
   },
   {
+   "title": "Applied Scientist I, Prime Video Experiences Technology",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology",
+   "posted": "2026-12-22",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
+   "title": "Applied Scientist II, Prime Video X-Ray",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10635076/applied-scientist-ii-prime-video-x-ray",
+   "posted": "2026-12-22",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
+   "title": "Applied Scientist, Last Mile Science",
+   "location": "Bellevue, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10634531/applied-scientist-last-mile-science",
+   "posted": "2026-12-21",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
    "title": "Applied Scientist \u2013 Dexterous Manipulation with Imitation and Reinforcement Learning, RIVR, RIVR",
    "location": "Zurich, Zurich, CHE",
    "url": "https://www.amazon.jobs/en/jobs/10634157/applied-scientist-dexterous-manipulation-with-imitation-and-reinforcement-learning-rivr-rivr",
@@ -6264,9 +6284,39 @@ window.JOBS_DATA = {
    "source": "amazon"
   },
   {
-   "title": "SLAM Software Engineer, RIVR",
-   "location": "Zurich, Zurich, CHE",
-   "url": "https://www.amazon.jobs/en/jobs/10632964/slam-software-engineer-rivr",
+   "title": "Applied Scientist II",
+   "location": "Pasadena, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10634364/applied-scientist-ii",
+   "posted": "2026-12-21",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
+   "title": "Sr. Applied Scientist, Amazon Ads",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10634664/sr-applied-scientist-amazon-ads",
+   "posted": "2026-12-21",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
+   "title": "Senior Applied Scientist , Amazon Ads, Media Enablement, Amazon Ads",
+   "location": "Palo Alto, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10634754/senior-applied-scientist-amazon-ads-media-enablement-amazon-ads",
+   "posted": "2026-12-21",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
+   "title": "Principal Technical Program Manager, Data Intelligence and Applied AI Products",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10634708/principal-technical-program-manager-data-intelligence-and-applied-ai-products",
    "posted": "2026-12-21",
    "org": "Amazon",
    "sector": "industry",
@@ -6507,16 +6557,6 @@ window.JOBS_DATA = {
    "title": "Applied Scientist II, Amazon Industrial Robotics",
    "location": "Wilmington, Massachusetts, USA",
    "url": "https://www.amazon.jobs/en/jobs/10632683/applied-scientist-ii-amazon-industrial-robotics",
-   "posted": "2026-12-17",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Research",
-   "source": "amazon"
-  },
-  {
-   "title": "Sr Applied Scientist, AWS Science of Security, AWS Provable Security",
-   "location": "New York, New York, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10631976/sr-applied-scientist-aws-science-of-security-aws-provable-security",
    "posted": "2026-12-17",
    "org": "Amazon",
    "sector": "industry",
@@ -6774,54 +6814,34 @@ window.JOBS_DATA = {
    "source": "amazon"
   },
   {
-   "title": "Data Scientist II - AMZ10618354",
-   "location": "Arlington, Virginia, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10631091/data-scientist-ii-amz10618354",
-   "posted": "2026-12-16",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Research",
-   "source": "amazon"
+   "title": "ECE Part-Time Lecturer - Artificial Intelligence (Portland)",
+   "org": "Northeastern University",
+   "location": "Maine, United States",
+   "url": "https://jobs.chronicle.com/job/38081787/ece-part-time-lecturer-artificial-intelligence-portland-/",
+   "sector": "academic",
+   "type": "Faculty",
+   "posted": "2026-12-22",
+   "source": "Chronicle Jobs"
   },
   {
-   "title": "Software Development Engineer, Knowledge Graphs, AGI Information and Multimodal AI eXperience",
-   "location": "Sunnyvale, California, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10630963/software-development-engineer-knowledge-graphs-agi-information-and-multimodal-ai-experience",
-   "posted": "2026-12-16",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "amazon"
+   "title": "Assistant Professor, Industrial and Systems Engineering (Advanced Manufacturing Operations and",
+   "org": "University of Rhode Island",
+   "location": "Rhode Island, United States",
+   "url": "https://jobs.chronicle.com/job/38081783/assistant-professor-industrial-and-systems-engineering-advanced-manufacturing-operations-and/",
+   "sector": "academic",
+   "type": "Faculty",
+   "posted": "2026-12-22",
+   "source": "Chronicle Jobs"
   },
   {
-   "title": "Global Artificial Intelligence Associate, MLD Operations",
-   "location": "CRI",
-   "url": "https://www.amazon.jobs/en/jobs/10631246/global-artificial-intelligence-associate-mld-operations",
-   "posted": "2026-12-16",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "amazon"
-  },
-  {
-   "title": "Front End Engineer II, Global Operations, AI",
-   "location": "Westborough, Massachusetts, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10631017/front-end-engineer-ii-global-operations-ai",
-   "posted": "2026-12-16",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "amazon"
-  },
-  {
-   "title": "Machine Learning Engineer II, Field AI Inference",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10628689/machine-learning-engineer-ii-field-ai-inference",
-   "posted": "2026-12-16",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "amazon"
+   "title": "Aerospace Engineering (UAS Autonomy and Geographical Information Systems), Assistant Professor",
+   "org": "Cal Poly Pomona",
+   "location": "California, United States",
+   "url": "https://jobs.chronicle.com/job/38081688/aerospace-engineering-uas-autonomy-and-geographical-information-systems-assistant-professor/",
+   "sector": "academic",
+   "type": "Faculty",
+   "posted": "2026-12-21",
+   "source": "Chronicle Jobs"
   },
   {
    "title": "Open Rank, Tenured/Tenure-Track Faculty Position in Robotics",
@@ -6994,16 +7014,6 @@ window.JOBS_DATA = {
    "source": "Chronicle Jobs"
   },
   {
-   "title": "Postdoctoral Researcher \u2013 Machine Learning River Forecasting",
-   "org": "University of Minnesota",
-   "location": "Twin Cities, Minnesota, United States",
-   "url": "https://jobs.chronicle.com/job/38066621/postdoctoral-researcher-machine-learning-river-forecasting/",
-   "sector": "academic",
-   "type": "Postdoc",
-   "posted": "2026-11-13",
-   "source": "Chronicle Jobs"
-  },
-  {
    "title": "Assistant Professor of Education & AI Integration (MDSK) Position #004884",
    "org": "UNC Charlotte",
    "location": "Charlotte, North Carolina (US)",
@@ -7074,16 +7084,6 @@ window.JOBS_DATA = {
    "source": "Chronicle Jobs"
   },
   {
-   "title": "Endowed Chair in Computer Science in Artificial Intelligence",
-   "org": "Morgan State University",
-   "location": "Baltimore, Maryland, United States",
-   "url": "https://jobs.chronicle.com/job/38059565/endowed-chair-in-computer-science-in-artificial-intelligence/",
-   "sector": "academic",
-   "type": "Faculty",
-   "posted": "2026-11-02",
-   "source": "Chronicle Jobs"
-  },
-  {
    "title": "Computing and Mathematical Sciences Division - Open Rank Faculty Positions in Computer Vision",
    "org": "Mohamed bin Zayed University of Artificial Intelligence",
    "location": "Abu Dhabi, United Arab Emirates",
@@ -7140,16 +7140,6 @@ window.JOBS_DATA = {
    "url": "https://jobs.chronicle.com/job/38055729/research-scientist-i-mechanical-systems/",
    "sector": "academic",
    "type": "Research staff",
-   "posted": "2026-10-22",
-   "source": "Chronicle Jobs"
-  },
-  {
-   "title": "Tenure-track Assistant Professor of Software Engineering for Intelligent Systems",
-   "org": "Oakland University",
-   "location": "Rochester, Michigan (US)",
-   "url": "https://jobs.chronicle.com/job/38055236/tenure-track-assistant-professor-of-software-engineering-for-intelligent-systems/",
-   "sector": "academic",
-   "type": "Faculty",
    "posted": "2026-10-22",
    "source": "Chronicle Jobs"
   },

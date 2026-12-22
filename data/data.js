@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-21T15:42:18Z",
+ "generated": "2026-12-22T14:17:18Z",
  "conferences": [
   {
    "key": "nips",
