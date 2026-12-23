@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-22T14:17:18Z",
+ "generated": "2026-12-23T13:58:59Z",
  "conferences": [
   {
    "key": "nips",
@@ -1207,29 +1207,30 @@ window.CONF_DATA = {
      "link": "https://iccv.thecvf.com/Conferences/2027",
      "date": "October 5-7, 2027",
      "place": "Hong Kong, China",
-     "deadlines": [],
-     "decisions": []
+     "deadlines": [
+      {
+       "label": "Abstract",
+       "note": "",
+       "utc": "2027-03-05T11:59:59Z",
+       "local": "2027-03-04 23:59 AoE"
+      },
+      {
+       "label": "Paper",
+       "note": "",
+       "utc": "2027-03-12T11:59:59Z",
+       "local": "2027-03-11 23:59 AoE"
+      }
+     ],
+     "decisions": [
+      {
+       "label": "",
+       "utc": "2027-06-10T11:59:59Z",
+       "local": "2027-06-09 23:59 AoE"
+      }
+     ]
     }
    ],
-   "estimate": {
-    "year": 2027,
-    "from_year": 2025,
-    "deadlines": [
-     {
-      "label": "Abstract",
-      "note": "",
-      "utc": "2027-03-04T09:59:59Z",
-      "local": "~Mar 04, 2027 (projected)"
-     },
-     {
-      "label": "Paper",
-      "note": "",
-      "utc": "2027-03-08T09:59:59Z",
-      "local": "~Mar 08, 2027 (projected)"
-     }
-    ],
-    "link": "https://iccv.thecvf.com/Conferences/2027"
-   },
+   "estimate": null,
    "rates": [
     {
      "year": 2021,
@@ -1257,43 +1258,63 @@ window.CONF_DATA = {
    "planning": [
     {
      "year": 2027,
-     "projected": true,
-     "from_year": 2025,
-     "link": null,
-     "date": null,
+     "projected": false,
+     "link": "https://iccv.thecvf.com/Conferences/2027",
+     "date": "October 5-7, 2027",
      "deadlines": [
       {
        "label": "Abstract",
        "note": "",
-       "utc": "2027-03-04T09:59:59Z",
-       "local": "2025-03-04 09:59 UTC+0"
+       "utc": "2027-03-05T11:59:59Z",
+       "local": "2027-03-04 23:59 AoE"
       },
       {
        "label": "Paper",
        "note": "",
-       "utc": "2027-03-08T09:59:59Z",
-       "local": "2025-03-08 09:59 UTC+0"
+       "utc": "2027-03-12T11:59:59Z",
+       "local": "2027-03-11 23:59 AoE"
       }
      ]
     },
     {
      "year": 2029,
      "projected": true,
-     "from_year": 2025,
+     "from_year": 2027,
      "link": null,
      "date": null,
      "deadlines": [
       {
        "label": "Abstract",
        "note": "",
-       "utc": "2029-03-04T09:59:59Z",
-       "local": "2025-03-04 09:59 UTC+0"
+       "utc": "2029-03-05T11:59:59Z",
+       "local": "2027-03-04 23:59 AoE"
       },
       {
        "label": "Paper",
        "note": "",
-       "utc": "2029-03-08T09:59:59Z",
-       "local": "2025-03-08 09:59 UTC+0"
+       "utc": "2029-03-12T11:59:59Z",
+       "local": "2027-03-11 23:59 AoE"
+      }
+     ]
+    },
+    {
+     "year": 2031,
+     "projected": true,
+     "from_year": 2027,
+     "link": null,
+     "date": null,
+     "deadlines": [
+      {
+       "label": "Abstract",
+       "note": "",
+       "utc": "2031-03-05T11:59:59Z",
+       "local": "2027-03-04 23:59 AoE"
+      },
+      {
+       "label": "Paper",
+       "note": "",
+       "utc": "2031-03-12T11:59:59Z",
+       "local": "2027-03-11 23:59 AoE"
       }
      ]
     }

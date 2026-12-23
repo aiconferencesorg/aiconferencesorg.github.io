@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cvpr-2027-decisions-2027-02-26t11-59-59z@ai-conference-deadlines
-DTSTAMP:20261222T141718Z
+DTSTAMP:20261223T135859Z
 DTSTART:20270226T115959Z
 DTEND:20270226T115959Z
 SUMMARY:CVPR 2027: Decisions
@@ -17,5 +17,58 @@ DESCRIPTION:IEEE/CVF Conference on Computer Vision and Pattern Recognition
  . Local time: 2027-02-25 23:59 UTC-12. Official site: https://cvpr.thecvf
  .com/Conferences/2027
 URL:https://cvpr.thecvf.com/Conferences/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:iccv-2027-abstract-2027-03-05t11-59-59z@ai-conference-deadlines
+DTSTAMP:20261223T135859Z
+DTSTART:20270305T115959Z
+DTEND:20270305T115959Z
+SUMMARY:ICCV 2027: Abstract deadline
+DESCRIPTION:IEEE International Conference on Computer Vision. Local time: 
+ 2027-03-04 23:59 AoE. Official site: https://iccv.thecvf.com/Conferences/
+ 2027
+URL:https://iccv.thecvf.com/Conferences/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:ICCV 2027: Abstract deadline in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:ICCV 2027: Abstract deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iccv-2027-paper-2027-03-12t11-59-59z@ai-conference-deadlines
+DTSTAMP:20261223T135859Z
+DTSTART:20270312T115959Z
+DTEND:20270312T115959Z
+SUMMARY:ICCV 2027: Paper deadline
+DESCRIPTION:IEEE International Conference on Computer Vision. Local time: 
+ 2027-03-11 23:59 AoE. Official site: https://iccv.thecvf.com/Conferences/
+ 2027
+URL:https://iccv.thecvf.com/Conferences/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:ICCV 2027: Paper deadline in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:ICCV 2027: Paper deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iccv-2027-decisions-2027-06-10t11-59-59z@ai-conference-deadlines
+DTSTAMP:20261223T135859Z
+DTSTART:20270610T115959Z
+DTEND:20270610T115959Z
+SUMMARY:ICCV 2027: Decisions
+DESCRIPTION:IEEE International Conference on Computer Vision. Local time: 
+ 2027-06-09 23:59 AoE. Official site: https://iccv.thecvf.com/Conferences/
+ 2027
+URL:https://iccv.thecvf.com/Conferences/2027
 END:VEVENT
 END:VCALENDAR
