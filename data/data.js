@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-23T13:58:59Z",
+ "generated": "2026-12-24T14:01:45Z",
  "conferences": [
   {
    "key": "nips",
@@ -2203,7 +2203,25 @@ window.CONF_DATA = {
      ]
     }
    ],
-   "estimate": null,
+   "estimate": {
+    "year": 2029,
+    "from_year": 2027,
+    "deadlines": [
+     {
+      "label": "Paper \u00b7 ARR Submission",
+      "note": "",
+      "utc": "2028-10-13T11:59:59Z",
+      "local": "~Oct 13, 2028 (projected)"
+     },
+     {
+      "label": "Paper",
+      "note": "NAACL commitment after ARR meta-reviews; reviewed papers only",
+      "utc": "2028-12-24T11:59:59Z",
+      "local": "~Dec 24, 2028 (projected)"
+     }
+    ],
+    "link": null
+   },
    "rates": [
     {
      "year": 2021,
@@ -2222,20 +2240,6 @@ window.CONF_DATA = {
    ],
    "cycle": 2,
    "planning": [
-    {
-     "year": 2027,
-     "projected": false,
-     "link": "https://2027.naacl.org/",
-     "date": "June 1-5, 2027",
-     "deadlines": [
-      {
-       "label": "Paper",
-       "note": "NAACL commitment after ARR meta-reviews; reviewed papers only",
-       "utc": "2026-12-24T11:59:59Z",
-       "local": "2026-12-23 23:59 UTC-12"
-      }
-     ]
-    },
     {
      "year": 2029,
      "projected": true,
