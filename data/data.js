@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-24T14:01:45Z",
+ "generated": "2026-12-25T13:59:15Z",
  "conferences": [
   {
    "key": "nips",
@@ -3281,7 +3281,7 @@ window.CONF_DATA = {
    "title": "AAMAS",
    "description": "International Conference on Autonomous Agents and Multiagent Systems",
    "area": "General AI",
-   "core": "A*",
+   "core": "A",
    "ccf": "B",
    "dblp": "ifaamas",
    "editions": [

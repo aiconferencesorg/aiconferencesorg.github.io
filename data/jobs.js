@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
- "generated": "2026-12-24T14:01:46Z",
+ "generated": "2026-12-25T13:59:15Z",
  "boards": [
   {
    "name": "Anthropic",
@@ -31,7 +31,7 @@ window.JOBS_DATA = {
   },
   {
    "name": "Cohere",
-   "count": 21
+   "count": 22
   },
   {
    "name": "Physical Intelligence",
@@ -64,6 +64,10 @@ window.JOBS_DATA = {
   {
    "name": "Saronic",
    "count": 17
+  },
+  {
+   "name": "Palantir",
+   "count": 9
   },
   {
    "name": "Agility Robotics",
@@ -109,7 +113,6 @@ window.JOBS_DATA = {
  "failed": [
   "xAI",
   "Google DeepMind",
-  "Palantir",
   "NVIDIA"
  ],
  "more_academic": [
@@ -171,7 +174,7 @@ window.JOBS_DATA = {
  "academic_sources": [
   "Chronicle Jobs"
  ],
- "academic_feed_count": 51,
+ "academic_feed_count": 50,
  "jobs": [
   {
    "title": "Applied AI Architect, Financial Institutions (FSI)",
@@ -1275,8 +1278,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Machine Learning Tracking Engineer",
-   "location": "Broomfield, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
+   "location": "Waltham, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
    "posted": "2026-12-09",
    "org": "Anduril",
    "sector": "industry",
@@ -1285,8 +1288,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Machine Learning Tracking Engineer",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
+   "location": "Broomfield, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
    "posted": "2026-12-09",
    "org": "Anduril",
    "sector": "industry",
@@ -2398,6 +2401,16 @@ window.JOBS_DATA = {
    "location": "Ottawa \u00b7 Remote",
    "url": "https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda",
    "posted": "2026-12-22",
+   "org": "Cohere",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "ashby"
+  },
+  {
+   "title": "Engineering Manager, AI Products",
+   "location": "Toronto \u00b7 Remote",
+   "url": "https://jobs.ashbyhq.com/cohere/0419fd73-4f3d-4e5e-bb19-95f43b5f65c6",
+   "posted": "2026-12-18",
    "org": "Cohere",
    "sector": "industry",
    "type": "Engineering",
@@ -4474,6 +4487,96 @@ window.JOBS_DATA = {
    "source": "ashby"
   },
   {
+   "title": "Full Stack Software Engineer - Sovereign AI Platform",
+   "location": "London, United Kingdom",
+   "url": "https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878",
+   "posted": "2026-12-15",
+   "org": "Palantir",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "lever"
+  },
+  {
+   "title": "Full Stack Software Engineer - Sovereign AI Platform",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
+   "posted": "2026-12-14",
+   "org": "Palantir",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "lever"
+  },
+  {
+   "title": "Software Engineer, Internship - Sovereign AI Systems",
+   "location": "London, United Kingdom",
+   "url": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e",
+   "posted": "2026-11-05",
+   "org": "Palantir",
+   "sector": "industry",
+   "type": "Internship",
+   "source": "lever"
+  },
+  {
+   "title": "Software Engineer, Internship - Sovereign AI Systems",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
+   "posted": "2026-11-05",
+   "org": "Palantir",
+   "sector": "industry",
+   "type": "Internship",
+   "source": "lever"
+  },
+  {
+   "title": "Software Engineer - Applied AI, Defense Applications",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+   "posted": "2026-11-02",
+   "org": "Palantir",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "lever"
+  },
+  {
+   "title": "Software Engineer - Applied AI, Defense Applications",
+   "location": "Washington, D.C.",
+   "url": "https://jobs.lever.co/palantir/ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
+   "posted": "2026-11-02",
+   "org": "Palantir",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "lever"
+  },
+  {
+   "title": "Senior Software Engineer - Autonomous Systems",
+   "location": "Washington, D.C.",
+   "url": "https://jobs.lever.co/palantir/d40d5d19-8f9e-4e6b-b4d3-b7457c90adec",
+   "posted": "2026-07-22",
+   "org": "Palantir",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "lever"
+  },
+  {
+   "title": "Senior Software Engineer - Autonomous Systems",
+   "location": "Palo Alto, CA",
+   "url": "https://jobs.lever.co/palantir/d7030550-f80f-422c-965f-3120db433dea",
+   "posted": "2026-07-22",
+   "org": "Palantir",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "lever"
+  },
+  {
+   "title": "Software Engineer - Edge AI Systems",
+   "location": "Seattle, WA",
+   "url": "https://jobs.lever.co/palantir/67110929-adea-41c3-851a-8882e222d9e4",
+   "posted": "2026-07-22",
+   "org": "Palantir",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "lever"
+  },
+  {
    "title": "Senior Staff Software Engineer, Perception Sensors",
    "location": "Remote",
    "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6236599004",
@@ -4685,8 +4788,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Staff Robotics Engineer - Humanoid Controls",
-   "location": "Sunnyvale, CA",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/6280476004?gh_jid=6280476004",
+   "location": "Austin, TX",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6280772004?gh_jid=6280772004",
    "posted": "2026-12-04",
    "org": "Apptronik",
    "sector": "industry",
@@ -4695,8 +4798,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Staff Robotics Engineer - Humanoid Controls",
-   "location": "Austin, TX",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/6280772004?gh_jid=6280772004",
+   "location": "Sunnyvale, CA",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6280476004?gh_jid=6280476004",
    "posted": "2026-12-04",
    "org": "Apptronik",
    "sector": "industry",
@@ -4745,8 +4848,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Staff Technical Program Manager, Physical AI",
-   "location": "Sunnyvale, CA",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/6264796004?gh_jid=6264796004",
+   "location": "Austin, Texas",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6264814004?gh_jid=6264814004",
    "posted": "2026-11-17",
    "org": "Apptronik",
    "sector": "industry",
@@ -4755,8 +4858,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Staff Technical Program Manager, Physical AI",
-   "location": "Austin, Texas",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/6264814004?gh_jid=6264814004",
+   "location": "Sunnyvale, CA",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6264796004?gh_jid=6264796004",
    "posted": "2026-11-17",
    "org": "Apptronik",
    "sector": "industry",
@@ -5865,8 +5968,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Sweden",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+   "location": "Remote - France",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
    "posted": "2026-10-15",
    "org": "Databricks",
    "sector": "industry",
@@ -5875,8 +5978,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - France",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
+   "location": "Remote - Sweden",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
    "posted": "2026-10-15",
    "org": "Databricks",
    "sector": "industry",
@@ -6174,9 +6277,9 @@ window.JOBS_DATA = {
    "source": "greenhouse"
   },
   {
-   "title": "Member of Technical Staff-Science, Frontier AI & Robotics (FAR)",
-   "location": "San Francisco, California, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10637137/member-of-technical-staff-science-frontier-ai-robotics-far",
+   "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
    "posted": "2026-12-24",
    "org": "Amazon",
    "sector": "industry",
@@ -6337,16 +6440,6 @@ window.JOBS_DATA = {
    "title": "Sr. Applied Scientist, Agent Evaluation and Experimentation, DTx Science",
    "location": "New York, New York, USA",
    "url": "https://www.amazon.jobs/en/jobs/10635356/sr-applied-scientist-agent-evaluation-and-experimentation-dtx-science",
-   "posted": "2026-12-22",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Research",
-   "source": "amazon"
-  },
-  {
-   "title": "Applied Scientist II, Sponsored Products and Brands Auctions",
-   "location": "Seattle, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10635976/applied-scientist-ii-sponsored-products-and-brands-auctions",
    "posted": "2026-12-22",
    "org": "Amazon",
    "sector": "industry",
@@ -6767,6 +6860,16 @@ window.JOBS_DATA = {
    "title": "Delivery Consultant - AI/ML",
    "location": "Stockholm, Stockholm County, SWE",
    "url": "https://www.amazon.jobs/en/jobs/10631783/delivery-consultant-ai-ml",
+   "posted": "2026-12-17",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "amazon"
+  },
+  {
+   "title": "Member of Technical Staff, Frontier AI & Robotics (FAR)",
+   "location": "Zurich, Zurich, CHE",
+   "url": "https://www.amazon.jobs/en/jobs/10631943/member-of-technical-staff-frontier-ai-robotics-far",
    "posted": "2026-12-17",
    "org": "Amazon",
    "sector": "industry",
@@ -7368,16 +7471,6 @@ window.JOBS_DATA = {
    "org": "Mohamed bin Zayed University of Artificial Intelligence",
    "location": "Sunnyvale, California, United States",
    "url": "https://jobs.chronicle.com/job/38046483/research-scientist-nlp/",
-   "sector": "academic",
-   "type": "Research staff",
-   "posted": "2026-10-02",
-   "source": "Chronicle Jobs"
-  },
-  {
-   "title": "Research Scientist - NLP",
-   "org": "Mohamed bin Zayed University of Artificial Intelligence",
-   "location": "Sunnyvale, California, United States",
-   "url": "https://jobs.chronicle.com/job/38057712/research-scientist-nlp/",
    "sector": "academic",
    "type": "Research staff",
    "posted": "2026-10-02",
