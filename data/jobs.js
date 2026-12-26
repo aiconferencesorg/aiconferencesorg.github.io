@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
- "generated": "2026-12-25T13:59:15Z",
+ "generated": "2026-12-26T13:23:40Z",
  "boards": [
   {
    "name": "Anthropic",
@@ -104,16 +104,13 @@ window.JOBS_DATA = {
   {
    "name": "Amazon",
    "count": 60
-  },
-  {
-   "name": "Boston Dynamics",
-   "count": 14
   }
  ],
  "failed": [
   "xAI",
   "Google DeepMind",
-  "NVIDIA"
+  "NVIDIA",
+  "Boston Dynamics"
  ],
  "more_academic": [
   {
@@ -6877,146 +6874,6 @@ window.JOBS_DATA = {
    "source": "amazon"
   },
   {
-   "title": "Staff Machine Learning Research Scientist",
-   "location": "Waltham, MA",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-MA/Staff-Machine-Learning-Research-Scientist_R3554",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Research",
-   "source": "workday"
-  },
-  {
-   "title": "Lead Robotics Engineer- Spot Manipulation",
-   "location": "Waltham, MA",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-MA/Lead-Manipulation-Architect---Spot_R3536",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "workday"
-  },
-  {
-   "title": "Software Intern, Controls \u2014 Logistics Robotics, Stretch Team",
-   "location": "Waltham Office (POST)",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Internship",
-   "source": "workday"
-  },
-  {
-   "title": "Software Intern, General Software - Logistics Robotics, Stretch Team",
-   "location": "Waltham Office (POST)",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Internship",
-   "source": "workday"
-  },
-  {
-   "title": "Software Intern, AI/ML \u2014 Logistics Robotics, Stretch Team",
-   "location": "Waltham Office (POST)",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Internship",
-   "source": "workday"
-  },
-  {
-   "title": "Software Intern, AI/ML \u2014 Logistics Robotics, Atlas Team",
-   "location": "Waltham Office (POST)",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Internship",
-   "source": "workday"
-  },
-  {
-   "title": "Inventory Control Specialist - RMAC",
-   "location": "Savannah",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Savannah/Inventory-Control-Specialist---RMAC_R3541",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "workday"
-  },
-  {
-   "title": "Staff Simulation Engineer",
-   "location": "Waltham Office (POST)",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Staff-Simulation-Engineer_R3413",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "workday"
-  },
-  {
-   "title": "Robot Fleet Manager",
-   "location": "Waltham, MA",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-MA/Robot-Fleet-Manager_R3469",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "workday"
-  },
-  {
-   "title": "Senior Research Scientist, Reinforcement Learning - Atlas",
-   "location": "Waltham Office (POST)",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Senior-Research-Scientist--Reinforcement-Learning---Atlas-_R2519",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Research",
-   "source": "workday"
-  },
-  {
-   "title": "Senior Staff Machine Learning Engineer",
-   "location": "Waltham, MA",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-MA/Senior-Staff-Machine-Learning-Engineer_R3458",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "workday"
-  },
-  {
-   "title": "Atlas Controls Reliability, Data Engineer",
-   "location": "Waltham Office (POST)",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Atlas-Controls-Reliability--Senior-Data-Engineer_R3241",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "workday"
-  },
-  {
-   "title": "Research Scientist, Atlas Behavior Learning",
-   "location": "Waltham Office (POST)",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Research-Scientist--Atlas-Behavior-Learning_R2550",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Research",
-   "source": "workday"
-  },
-  {
-   "title": "Software Engineer in Automation - Humanoid Robotics",
-   "location": "Waltham Office (POST)",
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Senior-Software-Engineer--Test-Infrastructure_R3393",
-   "posted": null,
-   "org": "Boston Dynamics",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "workday"
-  },
-  {
    "title": "ECE Part-Time Lecturer - Artificial Intelligence (Portland)",
    "org": "Northeastern University",
    "location": "Maine, United States",
@@ -7337,16 +7194,6 @@ window.JOBS_DATA = {
    "source": "Chronicle Jobs"
   },
   {
-   "title": "Professor (All Ranks) Quantum & Optical Science and Engineering",
-   "org": "School of Electrcial, Computer and Energy Engineering",
-   "location": "Tempe, Arizona (US)",
-   "url": "https://jobs.chronicle.com/job/38056188/professor-all-ranks-quantum-and-optical-science-and-engineering-/",
-   "sector": "academic",
-   "type": "Faculty",
-   "posted": "2026-10-26",
-   "source": "Chronicle Jobs"
-  },
-  {
    "title": "Computing and Mathematical Sciences Division \u2013 Open Rank Visiting Faculty Positions in Speech and",
    "org": "Mohamed bin Zayed University of Artificial Intelligence",
    "location": "Abu Dhabi, United Arab Emirates",
@@ -7471,6 +7318,16 @@ window.JOBS_DATA = {
    "org": "Mohamed bin Zayed University of Artificial Intelligence",
    "location": "Sunnyvale, California, United States",
    "url": "https://jobs.chronicle.com/job/38046483/research-scientist-nlp/",
+   "sector": "academic",
+   "type": "Research staff",
+   "posted": "2026-10-02",
+   "source": "Chronicle Jobs"
+  },
+  {
+   "title": "Research Scientist - NLP",
+   "org": "Mohamed bin Zayed University of Artificial Intelligence",
+   "location": "Sunnyvale, California, United States",
+   "url": "https://jobs.chronicle.com/job/38057712/research-scientist-nlp/",
    "sector": "academic",
    "type": "Research staff",
    "posted": "2026-10-02",

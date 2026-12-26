@@ -1,5 +1,5 @@
 window.CONF_DATA = {
- "generated": "2026-12-25T13:59:15Z",
+ "generated": "2026-12-26T13:23:39Z",
  "conferences": [
   {
    "key": "nips",
@@ -1683,27 +1683,6 @@ window.CONF_DATA = {
    "dblp": "bmvc",
    "editions": [
     {
-     "year": 2025,
-     "link": "https://bmvc2025.bmva.org/",
-     "date": "November 24-26, 2025",
-     "place": "Sheffield, UK",
-     "deadlines": [
-      {
-       "label": "Abstract",
-       "note": "",
-       "utc": "2025-05-13T23:59:59Z",
-       "local": "2025-05-13 23:59 UTC+0"
-      },
-      {
-       "label": "Paper",
-       "note": "",
-       "utc": "2025-05-16T23:59:59Z",
-       "local": "2025-05-16 23:59 UTC+0"
-      }
-     ],
-     "decisions": []
-    },
-    {
      "year": 2026,
      "link": "https://bmvc2026.bmva.org/",
      "date": "November 23-26, 2026",
@@ -1729,6 +1708,14 @@ window.CONF_DATA = {
        "local": "2026-08-07 23:59 AoE"
       }
      ]
+    },
+    {
+     "year": 2027,
+     "link": "https://bmvc2027.bmva.org/",
+     "date": "September 13-16, 2027",
+     "place": "Bath, UK",
+     "deadlines": [],
+     "decisions": []
     }
    ],
    "estimate": {
@@ -1748,7 +1735,7 @@ window.CONF_DATA = {
       "local": "~May 30, 2027 (projected)"
      }
     ],
-    "link": null
+    "link": "https://bmvc2027.bmva.org/"
    },
    "rates": [
     {
@@ -2001,27 +1988,6 @@ window.CONF_DATA = {
    "dblp": "emnlp",
    "editions": [
     {
-     "year": 2025,
-     "link": "https://2025.emnlp.org/",
-     "date": "November 5-7, 2025",
-     "place": "Suzhou, China (Hybrid)",
-     "deadlines": [
-      {
-       "label": "Paper \u00b7 ARR Submission",
-       "note": "",
-       "utc": "2025-05-20T11:59:59Z",
-       "local": "2025-05-19 23:59 UTC-12"
-      },
-      {
-       "label": "Paper",
-       "note": "Commitment deadline for papers reviewed by ARR",
-       "utc": "2025-08-02T11:59:59Z",
-       "local": "2025-08-01 23:59 UTC-12"
-      }
-     ],
-     "decisions": []
-    },
-    {
      "year": 2026,
      "link": "https://2026.emnlp.org/",
      "date": "October 25-27, 2026",
@@ -2041,27 +2007,24 @@ window.CONF_DATA = {
       }
      ],
      "decisions": []
+    },
+    {
+     "year": 2027,
+     "link": "https://2027.emnlp.org/",
+     "date": "November 2-7, 2027",
+     "place": "Barcel\u00f3 Maya Riviera, Mexico",
+     "deadlines": [
+      {
+       "label": "Paper \u00b7 ARR Submission",
+       "note": "",
+       "utc": "2027-04-06T11:59:59Z",
+       "local": "2027-04-05 23:59 UTC-12"
+      }
+     ],
+     "decisions": []
     }
    ],
-   "estimate": {
-    "year": 2027,
-    "from_year": 2026,
-    "deadlines": [
-     {
-      "label": "Paper \u00b7 ARR Submission",
-      "note": "",
-      "utc": "2027-05-26T11:59:59Z",
-      "local": "~May 26, 2027 (projected)"
-     },
-     {
-      "label": "Paper",
-      "note": "Commitment deadline for papers with ARR reviews and meta-reviews",
-      "utc": "2027-08-03T11:59:59Z",
-      "local": "~Aug 03, 2027 (projected)"
-     }
-    ],
-    "link": null
-   },
+   "estimate": null,
    "rates": [
     {
      "year": 2021,
@@ -2103,43 +2066,45 @@ window.CONF_DATA = {
    "planning": [
     {
      "year": 2027,
-     "projected": true,
-     "from_year": 2026,
-     "link": null,
-     "date": null,
+     "projected": false,
+     "link": "https://2027.emnlp.org/",
+     "date": "November 2-7, 2027",
      "deadlines": [
       {
        "label": "Paper \u00b7 ARR Submission",
        "note": "",
-       "utc": "2027-05-26T11:59:59Z",
-       "local": "2026-05-25 23:59 UTC-12"
-      },
-      {
-       "label": "Paper",
-       "note": "Commitment deadline for papers with ARR reviews and meta-reviews",
-       "utc": "2027-08-03T11:59:59Z",
-       "local": "2026-08-02 23:59 UTC-12"
+       "utc": "2027-04-06T11:59:59Z",
+       "local": "2027-04-05 23:59 UTC-12"
       }
      ]
     },
     {
      "year": 2028,
      "projected": true,
-     "from_year": 2026,
+     "from_year": 2027,
      "link": null,
      "date": null,
      "deadlines": [
       {
        "label": "Paper \u00b7 ARR Submission",
        "note": "",
-       "utc": "2028-05-26T11:59:59Z",
-       "local": "2026-05-25 23:59 UTC-12"
-      },
+       "utc": "2028-04-06T11:59:59Z",
+       "local": "2027-04-05 23:59 UTC-12"
+      }
+     ]
+    },
+    {
+     "year": 2029,
+     "projected": true,
+     "from_year": 2027,
+     "link": null,
+     "date": null,
+     "deadlines": [
       {
-       "label": "Paper",
-       "note": "Commitment deadline for papers with ARR reviews and meta-reviews",
-       "utc": "2028-08-03T11:59:59Z",
-       "local": "2026-08-02 23:59 UTC-12"
+       "label": "Paper \u00b7 ARR Submission",
+       "note": "",
+       "utc": "2029-04-06T11:59:59Z",
+       "local": "2027-04-05 23:59 UTC-12"
       }
      ]
     }
