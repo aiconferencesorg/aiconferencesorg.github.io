@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
- "generated": "2026-12-27T13:33:40Z",
+ "generated": "2026-12-28T16:54:29Z",
  "boards": [
   {
    "name": "Anthropic",
@@ -47,11 +47,11 @@ window.JOBS_DATA = {
   },
   {
    "name": "Zoox",
-   "count": 47
+   "count": 46
   },
   {
    "name": "Toyota Research Institute",
-   "count": 45
+   "count": 44
   },
   {
    "name": "Zipline",
@@ -75,7 +75,7 @@ window.JOBS_DATA = {
   },
   {
    "name": "Apptronik",
-   "count": 27
+   "count": 26
   },
   {
    "name": "1X",
@@ -171,7 +171,7 @@ window.JOBS_DATA = {
  "academic_sources": [
   "Chronicle Jobs"
  ],
- "academic_feed_count": 50,
+ "academic_feed_count": 51,
  "jobs": [
   {
    "title": "Applied AI Architect, Financial Institutions (FSI)",
@@ -315,8 +315,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Applied AI Architect,Cybersecurity",
-   "location": "Sydney, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
    "posted": "2026-12-11",
    "org": "Anthropic",
    "sector": "industry",
@@ -325,8 +325,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Applied AI Architect,Cybersecurity",
-   "location": "Singapore",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
+   "location": "Sydney, Australia",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
    "posted": "2026-12-11",
    "org": "Anthropic",
    "sector": "industry",
@@ -765,8 +765,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Regional Research Economist, Economic Research",
-   "location": "Tokyo, Japan",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
+   "location": "Seoul, South Korea",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008",
    "posted": "2026-10-22",
    "org": "Anthropic",
    "sector": "industry",
@@ -865,8 +865,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Research Scientist",
-   "location": "Fort Collins, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334991007?gh_jid=5334991007",
+   "location": "Huntsville, Alabama, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334973007?gh_jid=5334973007",
    "posted": "2026-12-22",
    "org": "Anduril",
    "sector": "industry",
@@ -875,8 +875,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Research Scientist",
-   "location": "Huntsville, Alabama, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334973007?gh_jid=5334973007",
+   "location": "Fort Collins, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334991007?gh_jid=5334991007",
    "posted": "2026-12-22",
    "org": "Anduril",
    "sector": "industry",
@@ -1005,8 +1005,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Head of TA Planning & Strategy, Delivery",
-   "location": "Costa Mesa, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329342007?gh_jid=5329342007",
+   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329349007?gh_jid=5329349007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -1015,8 +1015,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Head of TA Planning & Strategy, Delivery",
-   "location": "Boston, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5328243007?gh_jid=5328243007",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329342007?gh_jid=5329342007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -1035,8 +1035,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Head of TA Planning & Strategy, Delivery",
-   "location": "Seattle, Washington, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329349007?gh_jid=5329349007",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5328243007?gh_jid=5328243007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -1055,8 +1055,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Senior Product Designer, Mission Autonomy",
-   "location": "Seattle, Washington, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -1065,8 +1065,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Senior Product Designer, Mission Autonomy",
-   "location": "Boston, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
+   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -1335,8 +1335,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Machine Learning Research Scientist, Battlespace Awareness",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
+   "location": "Broomfield, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
    "posted": "2026-12-07",
    "org": "Anduril",
    "sector": "industry",
@@ -1345,8 +1345,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Machine Learning Research Scientist, Battlespace Awareness",
-   "location": "Broomfield, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
+   "location": "Waltham, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
    "posted": "2026-12-07",
    "org": "Anduril",
    "sector": "industry",
@@ -3654,16 +3654,6 @@ window.JOBS_DATA = {
    "source": "lever"
   },
   {
-   "title": "Senior/Staff Software Engineer - Machine Learning & System Optimization",
-   "location": "Foster City, CA",
-   "url": "https://jobs.lever.co/zoox/e1e3ddc4-b6cc-4873-87cf-bff2295109fb",
-   "posted": "2026-06-30",
-   "org": "Zoox",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "lever"
-  },
-  {
    "title": "Research Scientist, Agentic Robot Learning",
    "location": "Cambridge, MA",
    "url": "https://jobs.lever.co/tri/40cd2e02-1c1b-4f58-8504-7e167a550b85",
@@ -4101,16 +4091,6 @@ window.JOBS_DATA = {
    "org": "Toyota Research Institute",
    "sector": "industry",
    "type": "Internship",
-   "source": "lever"
-  },
-  {
-   "title": "Senior Research Engineer, Computer Vision (LFV/WFM)",
-   "location": "Los Altos, CA",
-   "url": "https://jobs.lever.co/tri/fcfe4b57-d1a0-47f6-b14f-98a4d30313eb",
-   "posted": "2026-06-30",
-   "org": "Toyota Research Institute",
-   "sector": "industry",
-   "type": "Research",
    "source": "lever"
   },
   {
@@ -4968,16 +4948,6 @@ window.JOBS_DATA = {
    "location": "Sunnyvale, CA",
    "url": "https://boards.greenhouse.io/apptronik/jobs/6119223004?gh_jid=6119223004",
    "posted": "2026-07-17",
-   "org": "Apptronik",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Senior Product Manager - Human Robot Interaction",
-   "location": "Austin, TX",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/6017584004?gh_jid=6017584004",
-   "posted": "2026-06-30",
    "org": "Apptronik",
    "sector": "industry",
    "type": "Engineering",
@@ -5955,8 +5925,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Sweden",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "posted": "2026-10-15",
    "org": "Databricks",
    "sector": "industry",
@@ -5975,8 +5945,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Germany",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Remote - Sweden",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
    "posted": "2026-10-15",
    "org": "Databricks",
    "sector": "industry",
@@ -6262,6 +6232,36 @@ window.JOBS_DATA = {
    "sector": "industry",
    "type": "Engineering",
    "source": "greenhouse"
+  },
+  {
+   "title": "Applied Scientist II, Artificial General Intelligence, AGI Information",
+   "location": "Berlin, Berlin, DEU",
+   "url": "https://www.amazon.jobs/en/jobs/10637764/applied-scientist-ii-artificial-general-intelligence-agi-information",
+   "posted": "2026-12-28",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
+   "title": "Senior Delivery Consultant - AI/ML, Professional Services - AWS Industries",
+   "location": "London, England, GBR",
+   "url": "https://www.amazon.jobs/en/jobs/10637919/senior-delivery-consultant-ai-ml-professional-services-aws-industries",
+   "posted": "2026-12-28",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "amazon"
+  },
+  {
+   "title": "AI Benchmarking Spec. - CHN, International Seller Growth",
+   "location": "Shanghai, CHN",
+   "url": "https://www.amazon.jobs/en/jobs/10637666/ai-benchmarking-spec-chn-international-seller-growth",
+   "posted": "2026-12-28",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "amazon"
   },
   {
    "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
@@ -6664,6 +6664,16 @@ window.JOBS_DATA = {
    "source": "amazon"
   },
   {
+   "title": "Applied Scientist, Amazon Core Search",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10632506/applied-scientist-amazon-core-search",
+   "posted": "2026-12-18",
+   "org": "Amazon",
+   "sector": "industry",
+   "type": "Research",
+   "source": "amazon"
+  },
+  {
    "title": "Software Development Engineer, ROBOTICS, Early Career - 2027",
    "location": "Toronto, Ontario, CAN",
    "url": "https://www.amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027",
@@ -6821,46 +6831,6 @@ window.JOBS_DATA = {
    "org": "Amazon",
    "sector": "industry",
    "type": "Research",
-   "source": "amazon"
-  },
-  {
-   "title": "Data Scientist II",
-   "location": "Arlington, Virginia, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10631566/data-scientist-ii",
-   "posted": "2026-12-17",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Research",
-   "source": "amazon"
-  },
-  {
-   "title": "Machine Learning Engineer",
-   "location": "Seattle, Washington, USA",
-   "url": "https://www.amazon.jobs/en/jobs/10631605/machine-learning-engineer",
-   "posted": "2026-12-17",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "amazon"
-  },
-  {
-   "title": "Delivery Consultant - AI/ML",
-   "location": "Stockholm, Stockholm County, SWE",
-   "url": "https://www.amazon.jobs/en/jobs/10631783/delivery-consultant-ai-ml",
-   "posted": "2026-12-17",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "amazon"
-  },
-  {
-   "title": "Member of Technical Staff, Frontier AI & Robotics (FAR)",
-   "location": "Zurich, Zurich, CHE",
-   "url": "https://www.amazon.jobs/en/jobs/10631943/member-of-technical-staff-frontier-ai-robotics-far",
-   "posted": "2026-12-17",
-   "org": "Amazon",
-   "sector": "industry",
-   "type": "Engineering",
    "source": "amazon"
   },
   {
@@ -7271,6 +7241,16 @@ window.JOBS_DATA = {
    "sector": "academic",
    "type": "Faculty",
    "posted": "2026-10-09",
+   "source": "Chronicle Jobs"
+  },
+  {
+   "title": "Robotics Mechanical Engineering Assistant Professor",
+   "org": "Wichita State University",
+   "location": "Wichita, Kansas, United States",
+   "url": "https://jobs.chronicle.com/job/38049768/robotics-mechanical-engineering-assistant-professor/",
+   "sector": "academic",
+   "type": "Faculty",
+   "posted": "2026-10-08",
    "source": "Chronicle Jobs"
   },
   {
