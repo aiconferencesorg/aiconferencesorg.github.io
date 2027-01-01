@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
- "generated": "2026-12-31T14:41:46Z",
+ "generated": "2027-01-01T15:06:35Z",
  "boards": [
   {
    "name": "Anthropic",
@@ -171,7 +171,7 @@ window.JOBS_DATA = {
  "academic_sources": [
   "Chronicle Jobs"
  ],
- "academic_feed_count": 52,
+ "academic_feed_count": 51,
  "jobs": [
   {
    "title": "Applied AI Architect, Financial Institutions (FSI)",
@@ -424,16 +424,6 @@ window.JOBS_DATA = {
    "source": "greenhouse"
   },
   {
-   "title": "Applied AI Architect, Industries",
-   "location": "London, UK",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
-   "posted": "2026-12-04",
-   "org": "Anthropic",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "greenhouse"
-  },
-  {
    "title": "AI Outcomes Manager, Life Sciences",
    "location": "Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498624008",
@@ -505,8 +495,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Applied AI Architect, Beneficial Deployment",
-   "location": "Sydney, Australia",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
    "posted": "2026-11-19",
    "org": "Anthropic",
    "sector": "industry",
@@ -515,8 +505,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Applied AI Architect, Beneficial Deployment",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+   "location": "Sydney, Australia",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
    "posted": "2026-11-19",
    "org": "Anthropic",
    "sector": "industry",
@@ -774,6 +764,16 @@ window.JOBS_DATA = {
    "source": "greenhouse"
   },
   {
+   "title": "Regional Research Economist, Economic Research",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008",
+   "posted": "2026-10-22",
+   "org": "Anthropic",
+   "sector": "industry",
+   "type": "Research",
+   "source": "greenhouse"
+  },
+  {
    "title": "Fleet Planning and Operations Manager",
    "location": "San Jose, CA",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4738922006",
@@ -885,8 +885,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Research Scientist",
-   "location": "Huntsville, Alabama, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334973007?gh_jid=5334973007",
+   "location": "Fort Collins, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334991007?gh_jid=5334991007",
    "posted": "2026-12-22",
    "org": "Anduril",
    "sector": "industry",
@@ -895,8 +895,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Research Scientist",
-   "location": "Fort Collins, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334991007?gh_jid=5334991007",
+   "location": "Huntsville, Alabama, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334973007?gh_jid=5334973007",
    "posted": "2026-12-22",
    "org": "Anduril",
    "sector": "industry",
@@ -1035,6 +1035,16 @@ window.JOBS_DATA = {
   },
   {
    "title": "Head of TA Planning & Strategy, Delivery",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329342007?gh_jid=5329342007",
+   "posted": "2026-12-16",
+   "org": "Anduril",
+   "sector": "industry",
+   "type": "Engineering",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Head of TA Planning & Strategy, Delivery",
    "location": "Seattle, Washington, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329349007?gh_jid=5329349007",
    "posted": "2026-12-16",
@@ -1054,16 +1064,6 @@ window.JOBS_DATA = {
    "source": "greenhouse"
   },
   {
-   "title": "Head of TA Planning & Strategy, Delivery",
-   "location": "Costa Mesa, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329342007?gh_jid=5329342007",
-   "posted": "2026-12-16",
-   "org": "Anduril",
-   "sector": "industry",
-   "type": "Engineering",
-   "source": "greenhouse"
-  },
-  {
    "title": "Inventory Control Systems Analyst",
    "location": "Tustin, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327926007?gh_jid=5327926007",
@@ -1075,8 +1075,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Senior Product Designer, Mission Autonomy",
-   "location": "Boston, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
+   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -1085,8 +1085,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Senior Product Designer, Mission Autonomy",
-   "location": "Seattle, Washington, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
    "posted": "2026-12-16",
    "org": "Anduril",
    "sector": "industry",
@@ -1355,16 +1355,6 @@ window.JOBS_DATA = {
   },
   {
    "title": "Machine Learning Research Scientist, Battlespace Awareness",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
-   "posted": "2026-12-07",
-   "org": "Anduril",
-   "sector": "industry",
-   "type": "Research",
-   "source": "greenhouse"
-  },
-  {
-   "title": "Machine Learning Research Scientist, Battlespace Awareness",
    "location": "Broomfield, Colorado, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
    "posted": "2026-12-07",
@@ -1374,9 +1364,9 @@ window.JOBS_DATA = {
    "source": "greenhouse"
   },
   {
-   "title": "Senior Machine Learning Research Scientist, Battlespace Awareness",
+   "title": "Machine Learning Research Scientist, Battlespace Awareness",
    "location": "Waltham, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318758007?gh_jid=5318758007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
    "posted": "2026-12-07",
    "org": "Anduril",
    "sector": "industry",
@@ -1387,6 +1377,16 @@ window.JOBS_DATA = {
    "title": "Senior Machine Learning Research Scientist, Battlespace Awareness",
    "location": "Broomfield, Colorado, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318757007?gh_jid=5318757007",
+   "posted": "2026-12-07",
+   "org": "Anduril",
+   "sector": "industry",
+   "type": "Research",
+   "source": "greenhouse"
+  },
+  {
+   "title": "Senior Machine Learning Research Scientist, Battlespace Awareness",
+   "location": "Waltham, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318758007?gh_jid=5318758007",
    "posted": "2026-12-07",
    "org": "Anduril",
    "sector": "industry",
@@ -4845,8 +4845,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Staff Technical Program Manager, Physical AI",
-   "location": "Austin, Texas",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/6264814004?gh_jid=6264814004",
+   "location": "Sunnyvale, CA",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6264796004?gh_jid=6264796004",
    "posted": "2026-11-17",
    "org": "Apptronik",
    "sector": "industry",
@@ -4855,8 +4855,8 @@ window.JOBS_DATA = {
   },
   {
    "title": "Staff Technical Program Manager, Physical AI",
-   "location": "Sunnyvale, CA",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/6264796004?gh_jid=6264796004",
+   "location": "Austin, Texas",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6264814004?gh_jid=6264814004",
    "posted": "2026-11-17",
    "org": "Apptronik",
    "sector": "industry",
@@ -6824,6 +6824,16 @@ window.JOBS_DATA = {
    "source": "amazon"
   },
   {
+   "title": "Faculty Position in Applied Artificial Intelligence (AI) and Management Innovation",
+   "org": "Massachusetts Institute of Technology, Sloan School of Management",
+   "location": "Massachusetts, United States",
+   "url": "https://jobs.chronicle.com/job/38083964/faculty-position-in-applied-artificial-intelligence-ai-and-management-innovation/",
+   "sector": "academic",
+   "type": "Faculty",
+   "posted": "2027-01-01",
+   "source": "Chronicle Jobs"
+  },
+  {
    "title": "ECE Part-Time Lecturer - Artificial Intelligence (Portland)",
    "org": "Northeastern University",
    "location": "Maine, United States",
@@ -6938,16 +6948,6 @@ window.JOBS_DATA = {
    "org": "Fulbright University Vietnam Corporation",
    "location": "",
    "url": "https://jobs.chronicle.com/job/38074010/open-rank-professor-in-mechanical-engineering-robotics-and-embedded-system/",
-   "sector": "academic",
-   "type": "Faculty",
-   "posted": "2026-12-07",
-   "source": "Chronicle Jobs"
-  },
-  {
-   "title": "Tenured/Tenure-track Faculty Position in Mathematical Artificial Intelligence",
-   "org": "Indiana University Bloomington",
-   "location": "Bloomington, Indiana, United States",
-   "url": "https://jobs.chronicle.com/job/38074071/tenured-tenure-track-faculty-position-in-mathematical-artificial-intelligence/",
    "sector": "academic",
    "type": "Faculty",
    "posted": "2026-12-07",
@@ -7138,16 +7138,6 @@ window.JOBS_DATA = {
    "org": "Mohamed bin Zayed University of Artificial Intelligence",
    "location": "Abu Dhabi, United Arab Emirates",
    "url": "https://jobs.chronicle.com/job/38058271/computing-and-mathematical-sciences-division-open-rank-faculty-positions-in-computer-vision/",
-   "sector": "academic",
-   "type": "Faculty",
-   "posted": "2026-11-02",
-   "source": "Chronicle Jobs"
-  },
-  {
-   "title": "Assistant Professor in Agentic AI and Autonomous Systems",
-   "org": "University of Hawaii at Manoa",
-   "location": "Hawaii, United States",
-   "url": "https://jobs.chronicle.com/job/38059260/assistant-professor-in-agentic-ai-and-autonomous-systems/",
    "sector": "academic",
    "type": "Faculty",
    "posted": "2026-11-02",
@@ -7408,22 +7398,6 @@ window.JOBS_DATA = {
    "curated": true
   },
   {
-   "title": "Assistant Professor, AI for Agriculture/Forestry/Natural Systems",
-   "org": "Purdue University",
-   "dept": "College of Agriculture",
-   "location": "West Lafayette, IN, USA",
-   "url": "https://careers.purdue.edu/job/Assistant-Professor,-Artificial-Intelligence-for-AgricultureForestryNatural-Systems/44262-en_US/",
-   "sector": "academic",
-   "type": "Faculty",
-   "rank": "Assistant Professor",
-   "areas": null,
-   "deadline": "2026-11-01",
-   "deadline_label": "Review begins",
-   "rolling": true,
-   "posted": null,
-   "curated": true
-  },
-  {
    "title": "Postdoctoral Scientist, Robotics Research and AI Development",
    "org": "Amazon Robotics",
    "dept": "Fleet Science",
@@ -7482,38 +7456,6 @@ window.JOBS_DATA = {
    "rank": "Senior, tenure-track or tenured",
    "areas": null,
    "deadline": "2026-12-15",
-   "deadline_label": "Full consideration by",
-   "rolling": true,
-   "posted": null,
-   "curated": true
-  },
-  {
-   "title": "Tenure-Track Faculty in Artificial Intelligence (2 positions)",
-   "org": "University of Colorado Boulder",
-   "dept": "Department of Computer Science",
-   "location": "Boulder, CO, USA",
-   "url": "https://jobs.colorado.edu/jobs/JobDetail/Tenure-Track-Faculty-in-Artificial-Intelligence/74736",
-   "sector": "academic",
-   "type": "Faculty",
-   "rank": "Assistant Professor",
-   "areas": "ML foundations, multimodal models, alignment and safety, physical and embodied AI, reasoning",
-   "deadline": "2026-11-01",
-   "deadline_label": "Full consideration by",
-   "rolling": true,
-   "posted": null,
-   "curated": true
-  },
-  {
-   "title": "Tenure-Track Faculty in Aerospace Engineering Sciences (4 positions)",
-   "org": "University of Colorado Boulder",
-   "dept": "Smead Department of Aerospace Engineering Sciences",
-   "location": "Boulder, CO, USA",
-   "url": "https://jobs.colorado.edu/jobs/JobDetail/Tenure-Track-Faculty-in-Aerospace-Engineering-Sciences/74888",
-   "sector": "academic",
-   "type": "Faculty",
-   "rank": "Assistant Professor",
-   "areas": "Autonomous uncrewed aircraft systems, flight dynamics and control, sensing and navigation",
-   "deadline": "2026-11-01",
    "deadline_label": "Full consideration by",
    "rolling": true,
    "posted": null,
@@ -7611,22 +7553,6 @@ window.JOBS_DATA = {
    "areas": "Aerospace, nonlinear dynamics, control of fluid and structural systems",
    "deadline": "2026-12-01",
    "deadline_label": "Priority by",
-   "rolling": false,
-   "posted": null,
-   "curated": true
-  },
-  {
-   "title": "Four Postdoctoral Scholars in UAV Sensing, Swarms and Lidar",
-   "org": "Northern Arizona University",
-   "dept": "Radiant Center for Remote Sensing / Sanghi College of Engineering",
-   "location": "Flagstaff, AZ, USA",
-   "url": "https://discuss.px4.io/t/hiring-4-postdocs-in-uavs/49554",
-   "sector": "academic",
-   "type": "Postdoc",
-   "rank": null,
-   "areas": "Radio source localization from the air, UAV sensor payloads, swarm simulation, UAV lidar digital twins",
-   "deadline": null,
-   "deadline_label": null,
    "rolling": false,
    "posted": null,
    "curated": true
